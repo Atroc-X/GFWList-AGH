@@ -29228,6 +29228,7 @@ domain:sni1dcb6gl.wpc.edgecastcdn.net
 domain:snjulebu.com
 domain:snk-corp.co.jp
 domain:snk-corp.info
+domain:snkesports.com
 domain:snkplaymore.info
 domain:snmc.io
 domain:snow-plus.net
@@ -30853,6 +30854,7 @@ domain:teachmyass.com
 domain:teachparentstech.org
 domain:teamamericany.com
 domain:teamneedforspeed.com
+domain:teamorouter.com
 domain:teamskeet.com
 domain:teamspeak-services.com
 domain:teamspeak.com
