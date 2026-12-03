@@ -1681,6 +1681,7 @@ domain:aliassketchbookpro.com
 domain:aliassystems.com
 domain:aliasvisualizationstudio.com
 domain:aliaswavefront.com
+domain:alibabacloudsso.com
 domain:alicejapan.co.jp
 domain:aliengu.com
 domain:alienware.ae
@@ -33442,6 +33443,7 @@ domain:viacomcbspressexpress.com
 domain:viber.co
 domain:viber.com
 domain:viber.me
+domain:vibes.ai
 domain:vica.info
 domain:vicarious.ac.uk
 domain:victimsofcommunism.org
@@ -36240,6 +36242,7 @@ domain:yb-payment.ru
 domain:ycc.ac.uk
 domain:yccdn.ru
 domain:yclients.com
+domain:yclients.ru
 domain:ycoastco.ac.uk
 domain:ycombinator.com
 domain:ycrc.com.tw

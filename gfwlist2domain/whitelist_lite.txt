@@ -8478,6 +8478,7 @@ domain:95shubao.info
 domain:95xiu.com
 domain:95ye.com
 domain:95yijing.com
+domain:95ykf.com
 domain:960123.com
 domain:960638.com
 domain:96090090.com
@@ -19723,6 +19724,7 @@ domain:chatnos.com
 domain:chatopera.com
 domain:chatppt.com
 domain:chatqp.net
+domain:chatterflycdn.com
 domain:chatvgx.com
 domain:chatyygpt.com
 domain:chawo.com
@@ -20749,6 +20751,7 @@ domain:chinahorse.org
 domain:chinahosesupply.com
 domain:chinahotelgz.com
 domain:chinahpa.org
+domain:chinahpsy.com
 domain:chinahqjjw.com
 domain:chinahr.com
 domain:chinahrt.com
@@ -36069,6 +36072,7 @@ domain:gdokpackaging.com
 domain:gdolai.com
 domain:gdou.com
 domain:gdpace.com
+domain:gdpass.com
 domain:gdpcdz.com
 domain:gdpdd.com
 domain:gdpengquan.com
@@ -41083,6 +41087,7 @@ domain:gzmould.com
 domain:gzmpc.com
 domain:gzmri.com
 domain:gzmstech.com
+domain:gzmtr.cc
 domain:gzmtr.com
 domain:gzmtrticket.com
 domain:gzmylike.com
@@ -63519,6 +63524,7 @@ domain:meiyue.com
 domain:meiyujt.net
 domain:meiyuko.com
 domain:meiyuwang.com
+domain:meizgd.com
 domain:meizhan.com
 domain:meizhandian.com
 domain:meizhanggui.cc
@@ -72958,7 +72964,9 @@ domain:qifeizn.com
 domain:qifeng-safety.com
 domain:qifeng.com
 domain:qifenxiao.com
+domain:qifu.com
 domain:qifu.me
+domain:qifu.tech
 domain:qifuip.com
 domain:qigonggate.com
 domain:qigongworld.net
@@ -79355,6 +79363,7 @@ domain:shenzheninvestment.com
 domain:shenzhenjgw.com
 domain:shenzhenlianhua.com
 domain:shenzhenmakerfaire.com
+domain:shenzhenmc.com
 domain:shenzhenshouxin.com
 domain:shenzhenshuixie.com
 domain:shenzhentong.com
@@ -83096,6 +83105,7 @@ domain:stylechina.com
 domain:styles-sys.com
 domain:stzc.com
 domain:stztz.com
+domain:stzy.com
 domain:stzzx.com
 domain:su-jiao.com
 domain:su-long.com
@@ -90930,6 +90940,7 @@ domain:victorybio.com
 domain:viczz.com
 domain:vid12060hl.com
 domain:viday.org
+domain:vidda.tv
 domain:videaba.com
 domain:videasoft.com
 domain:video-study.com
@@ -103181,6 +103192,7 @@ domain:yoyojlb.com
 domain:yoyokko.com
 domain:yoyoogo.com
 domain:yoyosc.com
+domain:yoyoticket.com
 domain:yoyotown.com
 domain:yoyou.com
 domain:yoytang.com
