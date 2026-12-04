@@ -7669,6 +7669,7 @@ domain:codeium.com
 domain:codeiumdata.com
 domain:codeplex.com
 domain:coderabbit.ai
+domain:coderxi.com
 domain:codeseason.by
 domain:codeshare.io
 domain:codeskulptor.org
@@ -24847,6 +24848,7 @@ domain:paysitesreviews.net
 domain:paywb.com
 domain:paywb.ru
 domain:payypal.com
+domain:payzonaecom.com
 domain:pbabes.com
 domain:pbjar1205.pro
 domain:pble.ac.uk
