@@ -24176,6 +24176,7 @@ domain:openaiassets.blob.core.windows.net
 domain:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 domain:openaicom.imgix.net
 domain:openaicomproductionae4b.blob.core.windows.net
+domain:openaimerge.com
 domain:openallweb.com
 domain:openamt.com
 domain:openapi-quote.longbridge.cn
@@ -26384,6 +26385,7 @@ domain:qeliz.ac.uk
 domain:qgadmin.qatp1.net
 domain:qgadmin.qcpp1.net
 domain:qgadmin.qpdp1.net
+domain:qgcmz.com
 domain:qgirl.com.tw
 domain:qhigh.com
 domain:qi-gong.me
@@ -28164,6 +28166,7 @@ domain:search.xxx
 domain:search.yahoo.co.jp
 domain:search25.ac.uk
 domain:searchapi.culture.tw
+domain:searchgpt.com
 domain:searchlightpictures.com
 domain:searchtruth.com
 domain:searx.me
@@ -34240,6 +34243,7 @@ domain:waes.ac.uk
 domain:waf.ac.uk
 domain:waffle1999.com
 domain:wahas.com
+domain:waifulabs.com
 domain:waigaobu.com
 domain:waikeung.org
 domain:wailaike.net
@@ -35643,6 +35647,7 @@ domain:xn--qoq462m.com
 domain:xn--r8jwklh769h2mc880dk1o431a.com
 domain:xn--r8jwklh769hk43amcfoyl3z3a.com
 domain:xn--sjqr38j.com
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--tkry91n.com
 domain:xn--u2u927b.com
 domain:xn--ubt498knmf.com

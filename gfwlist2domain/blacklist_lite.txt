@@ -18085,6 +18085,7 @@ domain:opac-project.eu
 domain:open-assistant.io
 domain:openai.com
 domain:openai.org
+domain:openaimerge.com
 domain:openallweb.com
 domain:openamt.com
 domain:openapiplatform.com
@@ -19880,6 +19881,7 @@ domain:qcpp1.net
 domain:qctconnect.com
 domain:qdiehzz7.me
 domain:qdmomentum.com
+domain:qgcmz.com
 domain:qhigh.com
 domain:qi-gong.me
 domain:qianbai.tw
@@ -20989,6 +20991,7 @@ domain:seapuff.com
 domain:search.com
 domain:search.google
 domain:search.xxx
+domain:searchgpt.com
 domain:searchlightpictures.com
 domain:searchtruth.com
 domain:searx.me
@@ -25398,6 +25401,7 @@ domain:waa.tw
 domain:waccas.com
 domain:waffle1999.com
 domain:wahas.com
+domain:waifulabs.com
 domain:waigaobu.com
 domain:waikeung.org
 domain:wailaike.net
@@ -26402,6 +26406,7 @@ domain:xn--qoq462m.com
 domain:xn--r8jwklh769h2mc880dk1o431a.com
 domain:xn--r8jwklh769hk43amcfoyl3z3a.com
 domain:xn--sjqr38j.com
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--tkry91n.com
 domain:xn--u2u927b.com
 domain:xn--ubt498knmf.com
