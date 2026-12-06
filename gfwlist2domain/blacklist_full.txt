@@ -6057,6 +6057,9 @@ domain:bybit.ada.support
 domain:bybit.biz
 domain:bybit.cloud
 domain:bybit.com
+domain:bybit.eu
+domain:bybit.kz
+domain:bybit.org
 domain:bybitglobal.com
 domain:bycbe.com
 domain:bycsi.com
@@ -12100,8 +12103,10 @@ domain:fetlife.com
 domain:fevernet.com
 domain:ff.im
 domain:ffacebook.com
+domain:ffbbbdc6d3c353211fe2ba39c9f744cd.com
 domain:ffc.ac.uk
 domain:ffddff.com
+domain:ffe390afd658c19dcbf707e0597b846d.de
 domain:fffdm.com
 domain:fffff.at
 domain:fffucked.com
@@ -35140,6 +35145,7 @@ domain:wsjmediakit.com
 domain:wsjplus.com
 domain:wsjshop.com
 domain:wsjwine.com
+domain:wsot2022.com
 domain:wspcr.ac.uk
 domain:wtbn.org
 domain:wtc.ac.uk
