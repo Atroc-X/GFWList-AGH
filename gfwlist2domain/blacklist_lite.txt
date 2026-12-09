@@ -3595,6 +3595,7 @@ domain:bild.de
 domain:bili2.cc
 domain:bili888.com
 domain:bili999.com
+domain:bilinovel.com
 domain:biliplus.com
 domain:biliworld.com
 domain:bill-safe.com
@@ -11154,6 +11155,7 @@ domain:haori888.com
 domain:haplorrhini.com
 domain:happ.info
 domain:happ.su
+domain:happy-vpn.com
 domain:happymeal.com
 domain:happymealdigital.com
 domain:happyon.jp
@@ -11909,6 +11911,8 @@ domain:hp-invent.info
 domain:hp-mns.com
 domain:hp-printing.com
 domain:hp-webplatform.com
+domain:hp-ww.com
+domain:hp.com
 domain:hp.company
 domain:hp.io
 domain:hp3d.com
@@ -11931,6 +11935,7 @@ domain:hpcmw.net
 domain:hpcodewarsbcn.com
 domain:hpcomputers.com
 domain:hpcomputerservices.com
+domain:hpconnected.com
 domain:hpconnected.net
 domain:hpconnected.org
 domain:hpconnected.us
