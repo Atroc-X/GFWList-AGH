@@ -36929,7 +36929,6 @@ domain:gouwuyu.com
 domain:gouyoukeji.com
 domain:gov-static.tech
 domain:gov.la
-domain:gov.mo
 domain:govagroup.com
 domain:govfz.com
 domain:govisionox.net
