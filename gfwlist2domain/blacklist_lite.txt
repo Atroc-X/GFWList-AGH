@@ -20008,6 +20008,7 @@ domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
 domain:qwapi.com
+domain:qwen.com
 domain:qx.net
 domain:qxbbs.org
 domain:qycz.org
