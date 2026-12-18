@@ -847,6 +847,7 @@ domain:addtoany.com
 domain:addtodropbox.com
 domain:addyoutube.com
 domain:adelaidebbs.com
+domain:adfox.ru
 domain:adgoogle.net
 domain:adguard-dns.com
 domain:adguard-dns.io
@@ -924,6 +925,7 @@ domain:adidastabletennis.com
 domain:adidasusnews.com
 domain:adinst.com
 domain:admeld.com
+domain:admetrica.ru
 domain:adminforge.de
 domain:adobe-aemassets-value.com
 domain:adobe-audience-finder.com
@@ -976,9 +978,11 @@ domain:adporn.cc
 domain:adpornu.xyz
 domain:ads-pixiv.net
 domain:ads-twitter.com
+domain:adsadvisor.io
 domain:adsense.com
 domain:adsensecustomsearchads.com
 domain:adsenseformobileapps.com
+domain:adsgram.ai
 domain:adskcloud.com
 domain:adskcloud.net
 domain:adskeng.net
@@ -1669,6 +1673,7 @@ domain:amplifyframework.com
 domain:amplitude.com
 domain:ampproject.com
 domain:ampproject.net
+domain:ampproject.org
 domain:ams02.space
 domain:amsterdamhotescort.com
 domain:amsterdamluxescort.com
@@ -1884,6 +1889,8 @@ domain:apole.com
 domain:apornotube.net
 domain:aporntv.com
 domain:apornvideo.com
+domain:app-ads-services.com
+domain:app-analytics-services-att.com
 domain:app-dynamics.com
 domain:app-measurement.net
 domain:app-pay.jp
@@ -2160,6 +2167,7 @@ domain:appstore.hk
 domain:appstore.my
 domain:appstore.ph
 domain:appteka.store
+domain:apptracer.ru
 domain:appule.com
 domain:appye.com
 domain:appyq.com
@@ -4526,6 +4534,7 @@ domain:bronto.com
 domain:brookings.edu
 domain:brotli.org
 domain:brourou.com
+domain:browser-intake-datadoghq.com
 domain:browser.run
 domain:brucewang.net
 domain:brutalbdsmtube.com
@@ -5574,6 +5583,7 @@ domain:clamwin.com
 domain:clannad-movie.jp
 domain:claravenger.com
 domain:clarionproject.org
+domain:clarity.ms
 domain:clash.com
 domain:clashmi.app
 domain:clashmini.com
@@ -6344,6 +6354,7 @@ domain:cutt.ly
 domain:cve.org
 domain:cwcams.com
 domain:cxense.com
+domain:cxhub.ru
 domain:cy22.tv
 domain:cyber-bay.info
 domain:cyber-bay.org
@@ -6649,6 +6660,7 @@ domain:dell.cd
 domain:dell.cg
 domain:dell.ch
 domain:dell.cl
+domain:dell.com
 domain:dell.cz
 domain:dell.de
 domain:dell.dk
@@ -7307,6 +7319,8 @@ domain:dotvpn.com
 domain:doub.io
 domain:doubibackup.com
 domain:doubiyunbackup.com
+domain:doubleclick.cn
+domain:doubleclick.com
 domain:doublethinklab.org
 domain:doubmirror.cf
 domain:douchi.space
@@ -8118,6 +8132,7 @@ domain:enterprisemarketingportal.google
 domain:enterprisepaging.com
 domain:enterprisessl.com
 domain:entnt.com
+domain:entrust.cn
 domain:entrust.com
 domain:entrust.net
 domain:entrustdatacard.com
@@ -8282,6 +8297,7 @@ domain:escortamsterdam1.com
 domain:escortdude.com
 domain:escortgirls.be
 domain:escortrankings.uk
+domain:eset.com
 domain:eset.eu
 domain:eset.sk
 domain:eset.systems
@@ -9410,6 +9426,7 @@ domain:foundationdns.org
 domain:fountmedia.io
 domain:fourthinternational.org
 domain:fourthns.systems
+domain:fout.jp
 domain:fox-corporation.com
 domain:fox-news.com
 domain:fox.com
@@ -10529,6 +10546,7 @@ domain:gmodules.com
 domain:gmoney.org
 domain:gmopg.jp
 domain:gmosign.com
+domain:gmossp-sp.jp
 domain:gmossp.jp
 domain:gmp4.com
 domain:gmx.net
@@ -10789,6 +10807,8 @@ domain:google.vu
 domain:google.ws
 domain:googleacquisitionmigration.com
 domain:googleadapis.com
+domain:googleads-cn.com
+domain:googleadsserving.cn
 domain:googleapis.cn
 domain:googleapps.com
 domain:googlearth.com
@@ -11544,6 +11564,7 @@ domain:hexxeh.net
 domain:hey.boo
 domain:heydoga.com
 domain:heydouga.com
+domain:heyuedi.com
 domain:heywire.com
 domain:heyzo.com
 domain:hf-iphone.com
@@ -12711,6 +12732,7 @@ domain:imore.com
 domain:imovie.eu
 domain:imoviegallery.com
 domain:imoviestage.com
+domain:impact-ad.jp
 domain:impactdesignhub.com
 domain:imperialbusiness.school
 domain:imperiodefamosas.com
@@ -15617,6 +15639,7 @@ domain:michill.jp
 domain:mickey.tv
 domain:mickybells.com
 domain:micoach.com
+domain:microad.jp
 domain:microbit.org
 domain:microsoft-falcon.io
 domain:microsoft-give.com
@@ -16460,6 +16483,7 @@ domain:ms-studiosmedia.com
 domain:ms365surfaceoffer.com
 domain:ms4dre.com
 domain:msa-it.org
+domain:msads.net
 domain:mschallenge2018.com
 domain:msdn.com
 domain:msedge.net
@@ -16483,6 +16507,7 @@ domain:msi.com
 domain:msidentity.com
 domain:msinnovationchallenge.com
 domain:msk.ru
+domain:msn.cn
 domain:msn.com
 domain:msn.net
 domain:msnbc.com
@@ -16613,6 +16638,7 @@ domain:my903.com
 domain:my9nj.com
 domain:myaccountglobalcash.com
 domain:myactimes.com
+domain:myadx.net
 domain:myamateurgirls.net
 domain:myamateurtv.com
 domain:myanmar-porn.com
@@ -16993,6 +17019,7 @@ domain:neiworks.com
 domain:nejm.org
 domain:nekoslovakia.net
 domain:nekoxxx.com
+domain:nelreports.net
 domain:nenastran.com
 domain:nengcard.com
 domain:nenitas.club
@@ -18100,6 +18127,7 @@ domain:opac-project.eu
 domain:open-assistant.io
 domain:openai.com
 domain:openai.org
+domain:openaifoundation.org
 domain:openaimerge.com
 domain:openallweb.com
 domain:openamt.com
@@ -20812,6 +20840,8 @@ domain:samair.ru
 domain:sambaporno.com
 domain:sambhota.org
 domain:samebags.com
+domain:samsungadhub.com
+domain:samsungads.com
 domain:samsungcloud.com
 domain:samsungconsent.com
 domain:samsungdm.com
@@ -21127,6 +21157,7 @@ domain:services-apple.net
 domain:services-exchange.com
 domain:serviceshp.com
 domain:servicetalk.io
+domain:serving-sys.com
 domain:serviporno.com
 domain:sesawe.net
 domain:sesawe.org
@@ -21716,6 +21747,7 @@ domain:skybet.com
 domain:skykiwi.com
 domain:skylanders.com
 domain:skylinktv.us
+domain:skymansion.net
 domain:skymatter.com
 domain:skynet.be
 domain:skyoceanrescue.com
@@ -22382,6 +22414,7 @@ domain:steam-chat.com
 domain:steam.tv
 domain:steamcommunity.com
 domain:steamconnecttest.com
+domain:steamcontent.com
 domain:steamdb.info
 domain:steamdeck.com
 domain:steamgames.com
@@ -22774,6 +22807,7 @@ domain:t66y.com
 domain:t91y.com
 domain:taa-usa.org
 domain:taaze.tw
+domain:tabbit.ai
 domain:tablesgenerator.com
 domain:taboola.com
 domain:tabooporn.tv
@@ -23715,6 +23749,7 @@ domain:tparents.org
 domain:tpension.ru
 domain:tpornstars.com
 domain:tr.com
+domain:trace-flow.ru
 domain:tracfone.com
 domain:tracker.gg
 domain:tracker.network
@@ -25003,6 +25038,7 @@ domain:vixengroup.com
 domain:vixvids.to
 domain:vizvaz.com
 domain:vjav.com
+domain:vk-analytics.ru
 domain:vk-apps.com
 domain:vk-apps.ru
 domain:vk-cdn.me
@@ -25639,6 +25675,8 @@ domain:webtm.ru
 domain:webtoons.com
 domain:webtoonscorp.com
 domain:webtype.com
+domain:webvisor.com
+domain:webvisor.org
 domain:webwarper.net
 domain:webworkerdaily.com
 domain:wechatlawsuit.com
@@ -25895,6 +25933,7 @@ domain:windowsmarketplace.com
 domain:windowsphone-int.com
 domain:windowsphone.com
 domain:windowsphoneme.com
+domain:windowssearch.com
 domain:windowsuem.com
 domain:windscribe.com
 domain:windsurf.build
@@ -26755,6 +26794,7 @@ domain:yaburi.men
 domain:yaddal.tv
 domain:yadi.sk
 domain:yadori.club
+domain:yads.tech
 domain:yaeby.info
 domain:yaeby.pro
 domain:yahoo.ae
@@ -26859,6 +26899,8 @@ domain:yammer.com
 domain:yamoon.club
 domain:yande.re
 domain:yandex-bank.net
+domain:yandex-metrica.ru
+domain:yandex-net.ru
 domain:yandex-team.com
 domain:yandex-team.ru
 domain:yandex.aero
@@ -26902,9 +26944,11 @@ domain:yandexdataschool.com
 domain:yandexdataschool.ru
 domain:yandexgo.com
 domain:yandexlyceum.ru
+domain:yandexmetrica.com
 domain:yandexwebcache.net
 domain:yandexwebcache.org
 domain:yangjianli.com
+domain:yango-ads.com
 domain:yango-b2b.com
 domain:yango-team.com
 domain:yango-tech.com

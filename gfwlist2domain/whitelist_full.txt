@@ -13,7 +13,6 @@ domain:00058.com
 domain:0006111xtz2.shop
 domain:0006266.com
 domain:00063.xin
-domain:000678.xin
 domain:000700.com
 domain:000714.xyz
 domain:000793.com
@@ -154,7 +153,6 @@ domain:01isp.net
 domain:01jinhua.com
 domain:01jzw.com
 domain:01p6xc08451.xin
-domain:01pxzw0737.xin
 domain:01rv.com
 domain:01skjj.com
 domain:01studio.cc
@@ -704,7 +702,6 @@ domain:0769web.net
 domain:0771.tv
 domain:07712008.com
 domain:07715555555.com
-domain:0771cts.com
 domain:0771cyts.com
 domain:0771rc.com
 domain:0772fang.com
@@ -858,7 +855,6 @@ domain:0ddvic16247.xin
 domain:0de41y26132.xin
 domain:0dian8.org
 domain:0dmhu412466.xin
-domain:0dou490764.xin
 domain:0dt83e18342.xin
 domain:0du.net
 domain:0du4br04412.xin
@@ -1830,6 +1826,7 @@ domain:1718china.com
 domain:1718world.com
 domain:171tax.com
 domain:171win.net
+domain:172.com
 domain:17207.com
 domain:17227877.com
 domain:172haoka.vip
@@ -2975,7 +2972,6 @@ domain:2haitao.com
 domain:2handsmt.com
 domain:2haohr.com
 domain:2heng.xin
-domain:2hu.net
 domain:2hua.com
 domain:2i1i.com
 domain:2ibook.com
@@ -3029,7 +3025,6 @@ domain:2tt.net
 domain:2tubaobao.xyz
 domain:2tx.com
 domain:2umj.com
-domain:2uroz.info
 domain:2v8d.com
 domain:2v9t3xf9z2.com
 domain:2w.com
@@ -3814,7 +3809,6 @@ domain:39h83s.com
 domain:39hd.com
 domain:39health.com
 domain:39jks.com
-domain:39jz.com
 domain:39kan.com
 domain:39meitu.com
 domain:39mob.com
@@ -5041,6 +5035,7 @@ domain:51yhzp.com
 domain:51yidun.com
 domain:51yilu.com
 domain:51yip.com
+domain:51yipei.com
 domain:51ykb.com
 domain:51ym.me
 domain:51ymxc.com
@@ -7388,6 +7383,7 @@ domain:8899yyy.vip
 domain:88bank.com
 domain:88caijing.com
 domain:88cdn.com
+domain:88cha.com
 domain:88dushu.com
 domain:88fang.com
 domain:88gogo.com
@@ -8724,6 +8720,7 @@ domain:acewill.net
 domain:acfechina.org
 domain:acflow.com
 domain:acftu.org
+domain:acfun.cn
 domain:acfun.com
 domain:acfun.net
 domain:acfun.tv
@@ -8800,10 +8797,7 @@ domain:actifchina.net
 domain:actime.net
 domain:actions-semi.com
 domain:actionsky.com
-domain:activate.activation-v2.kaspersky.com
 domain:activation-gp.com
-domain:activation-v2.geo.kaspersky.com
-domain:activation-v2.kaspersky.com
 domain:active.dji.com
 domain:activeclub.net
 domain:activepower.net
@@ -8964,6 +8958,10 @@ domain:adqiyu.com
 domain:adqtt.net
 domain:adquan.com
 domain:adrkwai.com
+domain:ads3-normal-hl.zijieapi.com
+domain:ads3-normal.zijieapi.com
+domain:ads5-normal-hl.zijieapi.com
+domain:ads5-normal.zijieapi.com
 domain:ads66.com
 domain:ads8.com
 domain:adsalecdn.com
@@ -9436,7 +9434,6 @@ domain:ai-ways.com
 domain:ai-yuanjing.com
 domain:ai.cc
 domain:ai.run
-domain:ai.zhaomi.cn
 domain:ai012.com
 domain:ai0513.com
 domain:ai257.com
@@ -9816,6 +9813,7 @@ domain:airchina.com
 domain:airchinacargo.com
 domain:airchinagroup.com
 domain:airchinaim.com
+domain:airchinalimited.com
 domain:airchinamedia.com
 domain:aircourses.com
 domain:aircx.bid
@@ -10067,7 +10065,6 @@ domain:ak47ids.com
 domain:aka700.com
 domain:aka700.net
 domain:aka815.net
-domain:akadns88.net
 domain:akadns99.net
 domain:akaifa.com
 domain:akailibrary.com
@@ -10174,7 +10171,6 @@ domain:aliapp.com
 domain:aliapp.org
 domain:aliappcdn.com
 domain:alibaba-inc.com
-domain:alibaba.cdn.steampipe.steamcontent.com
 domain:alibaba.com
 domain:alibaba.net
 domain:alibabacapital.com
@@ -10190,6 +10186,7 @@ domain:alibabafoundation.com
 domain:alibabafuturehotel.com
 domain:alibabagroup.com
 domain:alibabaonline.com
+domain:alibabapictures.com
 domain:alibabaplanet.com
 domain:alibabastars.com
 domain:alibabatech.org
@@ -10242,6 +10239,7 @@ domain:alighting.com
 domain:alihd.net
 domain:alihealth.hk
 domain:alihh.com
+domain:alihive.com
 domain:alihuahua.com
 domain:aliimg.com
 domain:aliiotapp.com
@@ -10479,6 +10477,7 @@ domain:all4seiya.net
 domain:allapp.link
 domain:allawnfs.com
 domain:allawno.com
+domain:allawnofs.com
 domain:allawntech.com
 domain:allbrightlaw.com
 domain:allchips.com
@@ -10592,6 +10591,7 @@ domain:amantang.com
 domain:amanyi.com
 domain:amap-cdn.com
 domain:amap.com
+domain:amap.net
 domain:amapauto.com
 domain:amarsoft.com
 domain:amassfreight.com
@@ -10600,7 +10600,6 @@ domain:amaxchina.com
 domain:amayad.com
 domain:amazfit.com
 domain:amazingsys.com
-domain:amazonaws.cn
 domain:ambassadorchina.com
 domain:amberbj.com
 domain:amberedu.com
@@ -10641,16 +10640,9 @@ domain:amo-solar.com
 domain:amo9.com
 domain:amoe.cc
 domain:amoydxmed.com
-domain:amp-api-edge-lb-cn.itunes-apple.com.akadns.net
-domain:amp-api-edge-lb.itunes-apple.com.akadns.net
-domain:amp-api-edge.apps.apple.com
 domain:amp-api-edge.music.apple.com
-domain:amp-api-search-edge.apps.apple.com
 domain:amp-api-updates.apps.apple.com
-domain:amp-api.apps.apple.com
 domain:amp-api.media.apple.com
-domain:amp-api.music.apple.com
-domain:amp-api.podcasts.apple.com
 domain:amp-intl.com
 domain:ampcn.com
 domain:amperobots.com
@@ -11121,8 +11113,6 @@ domain:aoch.com
 domain:aochengcdn.com
 domain:aocslb.com
 domain:aocter.net
-domain:aod-ssl.itunes.apple.com
-domain:aod.itunes.apple.com
 domain:aodabo.tech
 domain:aodaliyaqianzheng.com
 domain:aodbw.com
@@ -11242,6 +11232,7 @@ domain:apcta.com
 domain:apcups.org
 domain:apcupse.com
 domain:apdcdn.com
+domain:apdcdn.net
 domain:ape8.com
 domain:apearth.com
 domain:apecome.com
@@ -11263,7 +11254,6 @@ domain:api-ar.euwe1.uds.lenovo.com
 domain:api-ar.naea1.uds.lenovo.com
 domain:api-building.fun
 domain:api-cn-t.lenovo.com
-domain:api-edge.apps.apple.com
 domain:api-expo.com
 domain:api-forwards.com
 domain:api-m.com
@@ -11292,6 +11282,7 @@ domain:apifox.com
 domain:apifoxmock.com
 domain:apigateway.info
 domain:apigwtencent.com
+domain:apilog-web.acfun.cn
 domain:apim.work
 domain:apimkt.net
 domain:apipost.net
@@ -11354,7 +11345,6 @@ domain:app-router.com
 domain:app-site-association.cdn-apple.com
 domain:app-static.com
 domain:app-store.dji.com
-domain:app.moegirl.org.cn
 domain:app111.com
 domain:app111.org
 domain:app16688.com
@@ -11453,7 +11443,6 @@ domain:appstorehuan.com
 domain:apptao.com
 domain:apptaxi.net
 domain:apptrackerlink.com
-domain:apptrailers.itunes.apple.com
 domain:appubang.com
 domain:appublisher.com
 domain:appurl.cc
@@ -11478,7 +11467,6 @@ domain:apsgo.com
 domain:apsoto.com
 domain:apspharm.com
 domain:aptchip.com
-domain:aptdn.net
 domain:aptenon.com
 domain:apubond.com
 domain:apusic.com
@@ -11596,6 +11584,7 @@ domain:ark301.com
 domain:arkfeng.xyz
 domain:arkfwq.com
 domain:arkid.cc
+domain:arknights.com
 domain:arknightsframeassistant.com
 domain:arkoo.com
 domain:arkrdigital.com
@@ -12106,6 +12095,7 @@ domain:auxsmart.com
 domain:auxsol.com
 domain:auxsolcloud.com
 domain:auxtelecom.com
+domain:auxwy.com
 domain:auxyl.com
 domain:auyou.com
 domain:av-ic.com
@@ -12415,14 +12405,9 @@ domain:azbq.org
 domain:azchcdna.com
 domain:azchcdnb.com
 domain:azchcdnc.com
-domain:azchcdnd.com
-domain:azchcdne.com
-domain:azchcdnf.com
 domain:azchcdng.com
 domain:azchcdnh.com
-domain:azchcdni.com
 domain:azchcdnj.com
-domain:azchcdnk.com
 domain:azchcdnl.com
 domain:azchcdnm.com
 domain:azchcdnn.com
@@ -12598,7 +12583,6 @@ domain:bafangjuhe.com
 domain:bafangwy.com
 domain:baful.net
 domain:bag-cdn.itunes-apple.com.akadns.net
-domain:bag.itunes.apple.com
 domain:bagevent.com
 domain:bags163.com
 domain:bagsnet.com
@@ -12760,7 +12744,6 @@ domain:baijiexiu.com
 domain:baijincdn.com
 domain:baijingapp.com
 domain:baijob.com
-domain:baijunjz.com
 domain:baijunyao.com
 domain:baijus.net
 domain:baijuyi.com
@@ -15643,6 +15626,7 @@ domain:blxs.info
 domain:blxs.la
 domain:blycctv.com
 domain:blyun.com
+domain:blzddist1-a.akamaihd.net
 domain:blzls.xyz
 domain:blzpw.net
 domain:blzsjx.com
@@ -15935,7 +15919,6 @@ domain:bookfeel.com
 domain:bookgew.com
 domain:booking001.com
 domain:bookingtee.com
-domain:bookkeeper.itunes.apple.com
 domain:booknest.net
 domain:bookof.com
 domain:bookqi.com
@@ -16121,7 +16104,10 @@ domain:bpec.com
 domain:bpgjuice.net
 domain:bpgslbcn.com
 domain:bpi-shop.com
+domain:bpigagtm.com
 domain:bpigagtm.net
+domain:bplslb.com
+domain:bpltm.com
 domain:bpmlt.com
 domain:bpmuseum.com
 domain:bpqwxsh.com
@@ -16732,12 +16718,17 @@ domain:byte00.com
 domain:byte00.net
 domain:byte000.com
 domain:byte008.com
+domain:byte7bw.net
 domain:byteac.com
 domain:byteacct.com
 domain:byteacctimg.com
 domain:byteactivity.com
 domain:byteactivity11.com
 domain:byteactivity12.com
+domain:byteactivity13.com
+domain:byteactivity14.com
+domain:byteactivity15.com
+domain:byteactivity16.com
 domain:byteadverts.com
 domain:byteapi.com
 domain:byteapk.com
@@ -16786,6 +16777,7 @@ domain:bytegeckoext.com
 domain:bytegle.site
 domain:bytegle.tech
 domain:bytegoofy.com
+domain:bytegqpo.net
 domain:bytegrowth.com
 domain:bytegslb.com
 domain:bytehiservice.com
@@ -16797,6 +16789,7 @@ domain:byteimgc.com
 domain:byteinspire.com
 domain:byteintl.net
 domain:byteisland.com
+domain:bytelb.com
 domain:bytelb.net
 domain:bytelb000.net
 domain:bytell.net
@@ -16811,9 +16804,11 @@ domain:byteorg.com
 domain:byteorge.com
 domain:byteox.com
 domain:byteplus-api-test.com
+domain:byteplusapi-test.com
 domain:bytepluses-test.com
 domain:bytepluspcs-test.com
 domain:bytepoker.fun
+domain:byteq5k.com
 domain:byteq8u.net
 domain:bytertcmedia.com
 domain:bytescm.com
@@ -16832,6 +16827,8 @@ domain:bytetstatic.com
 domain:bytetstatic.net
 domain:byteug.com
 domain:bytevalk.com
+domain:bytevcloudapi.com
+domain:bytevcloudvod.com
 domain:bytevdn-boe.com
 domain:bytevdn.com
 domain:bytewars.cc
@@ -16839,6 +16836,7 @@ domain:bytewebservice.com
 domain:byteww.com
 domain:bytexns.com
 domain:bytexns.net
+domain:bytexopen.com
 domain:bytexservice.com
 domain:bytezhi.com
 domain:bythealthy.com
@@ -17418,7 +17416,6 @@ domain:caps-china.org
 domain:capsuleshanghai.com
 domain:captain-cro.com
 domain:captainbi.com
-domain:captive.apple.com
 domain:capturetheflag.fun
 domain:capvision.com
 domain:capwhale.com
@@ -18180,7 +18177,6 @@ domain:cdn-build.com
 domain:cdn-build.net
 domain:cdn-cba.com
 domain:cdn-cdn.net
-domain:cdn-cn.apple-mapkit.com
 domain:cdn-cn1.apple-mapkit.com
 domain:cdn-cn2.apple-mapkit.com
 domain:cdn-cn3.apple-mapkit.com
@@ -18192,11 +18188,8 @@ domain:cdn-speed.com
 domain:cdn-uc.cc
 domain:cdn-usa.skypixel.com
 domain:cdn-v.com
-domain:cdn.ampproject.org
 domain:cdn.apple-mapkit.com
 domain:cdn.fun
-domain:cdn.globalsigncdn.com.cdn.cloudflare.net
-domain:cdn.jetbrains.com
 domain:cdn.me
 domain:cdn.shanghai.nyu.edu
 domain:cdn.show
@@ -18276,6 +18269,7 @@ domain:cdnhwc3.com
 domain:cdnhwc4.com
 domain:cdnhwc5.com
 domain:cdnhwc6.com
+domain:cdnhwc7.com
 domain:cdnhwc8.com
 domain:cdnhwc9.com
 domain:cdnhwcajk17.com
@@ -18658,7 +18652,6 @@ domain:cersign.com
 domain:cersp.com
 domain:certicn.com
 domain:certified-timestamp.globalsign.com
-domain:certs-lb.apple.com.akadns.net
 domain:certs.apple.com
 domain:ces-transaction.com
 domain:cese2.com
@@ -18706,6 +18699,7 @@ domain:cf69.com
 domain:cfachina.org
 domain:cfanlost.com
 domain:cfbond.com
+domain:cfc108.com
 domain:cfc365.com
 domain:cfca-c.org
 domain:cfcf1958.com
@@ -19174,12 +19168,14 @@ domain:chasedream.com
 domain:chaseyanyu.net
 domain:chashebao.com
 domain:chashudi.com
+domain:chaspark.com
 domain:chat2db-ai.com
 domain:chat778.com
 domain:chatairc.com
 domain:chatanywhere.tech
 domain:chatartpro.com
 domain:chatdoing.com
+domain:chatdrama.net
 domain:chateaustarriver.com
 domain:chatglm.site
 domain:chatgptboke.com
@@ -19189,9 +19185,12 @@ domain:chatmindai.net
 domain:chatnos.com
 domain:chatopera.com
 domain:chatppt.com
+domain:chatqidian.net
 domain:chatqp.net
 domain:chatterflycdn.com
 domain:chatvgx.com
+domain:chatwrite.net
+domain:chatxiaoxiang.com
 domain:chatyygpt.com
 domain:chawo.com
 domain:chaxinyu.net
@@ -21592,7 +21591,6 @@ domain:cl0438.com
 domain:cl0579.com
 domain:cl1-cdn.origin-apple.com.akadns.net
 domain:cl1.apple.com
-domain:cl2-cdn.origin-apple.com.akadns.net
 domain:cl2-cn.apple.com
 domain:cl2.apple.com
 domain:cl2.apple.com.edgekey.net.globalredir.akadns.net
@@ -21631,6 +21629,7 @@ domain:classpodcdn.com
 domain:claviercn.com
 domain:clawchat.com
 domain:clawhub-mirror.com
+domain:clawhubmirror.com
 domain:clayidols.com
 domain:clb6.net
 domain:clboss.com
@@ -21681,7 +21680,6 @@ domain:clickserver.googleads.com
 domain:clicksun.net
 domain:clickwifi.net
 domain:clidone.com
-domain:client-api.itunes.apple.com
 domain:client-api.itunes.apple.com.mwcname.com
 domain:client.amplifi.com
 domain:client51.com
@@ -21965,7 +21963,6 @@ domain:cm2.hk
 domain:cm233.com
 domain:cm3721.com
 domain:cm442.com
-domain:cma.itunes.apple.com
 domain:cmacredit.org
 domain:cmakaoj.com
 domain:cmanuf.com
@@ -22127,7 +22124,6 @@ domain:cn-c114.net
 domain:cn-caa.com
 domain:cn-cav.com
 domain:cn-cddc.com
-domain:cn-cdn1.skymansion.net
 domain:cn-ceramic.com
 domain:cn-cg.com
 domain:cn-chenguang.com
@@ -22199,14 +22195,10 @@ domain:cn-zhentai.com
 domain:cn.alibabacloud.com
 domain:cn.bing.com
 domain:cn.bing.net
-domain:cn.download.nvidia.com
-domain:cn.eset.com
-domain:cn.mm.bing.net
 domain:cn.net
 domain:cn.pool.ntp.org
 domain:cn.sc.com
 domain:cn.widevine.com
-domain:cn.windowssearch.com
 domain:cn0-6.com
 domain:cn006.com
 domain:cn010w.com
@@ -23274,7 +23266,6 @@ domain:colineapp.com
 domain:colinker.com
 domain:colipu.com
 domain:collaborate.download.prss.microsoft.com
-domain:collaborateppe.download.prss.microsoft.com
 domain:collect-med.com
 domain:college-ing.com
 domain:college.globalsign.com
@@ -23339,7 +23330,6 @@ domain:comme.work
 domain:commonpcs-test.com
 domain:commonpcs.com
 domain:communicatte.com
-domain:communities.apple.com
 domain:comnergy.com
 domain:comocloud.net
 domain:compal.com
@@ -23382,7 +23372,6 @@ domain:conele.com
 domain:conew.com
 domain:configuration.apple.com
 domain:configuration.apple.com.akadns.net
-domain:configuration.ls.apple.com
 domain:confluxrpc.com
 domain:conghua.com
 domain:congmiqq.com
@@ -24473,7 +24462,6 @@ domain:crimoon.net
 domain:crinductance.com
 domain:crisydney.com
 domain:crjfw.com
-domain:crl-lb.apple.com.akadns.net
 domain:crl.alphassl.com
 domain:crl.apple.com
 domain:crl.globalsign.com
@@ -24484,7 +24472,6 @@ domain:crl2.alphassl.com
 domain:crlf0710.com
 domain:crlg.com
 domain:crlintex.com
-domain:crls.pki.goog
 domain:crm.cc
 domain:crm.lenovo.com
 domain:crm1001.com
@@ -25061,12 +25048,10 @@ domain:cudaojia.com
 domain:cueber.com
 domain:cuebzzy.com
 domain:cuelog.com
-domain:cueme-api.quark.cn
 domain:cugala.com
 domain:cuggw.com
 domain:cugroup.com
 domain:cuhnj.com
-domain:cui1000.com
 domain:cuihuan.net
 domain:cuijiahua.com
 domain:cuilai.com
@@ -25711,7 +25696,6 @@ domain:dadiyimao.com
 domain:dadongwu.com
 domain:dadou.com
 domain:daduoduo.com
-domain:daduofa.com
 domain:dadushixiecheng.com
 domain:daerzhu.com
 domain:daeshin-china.com
@@ -26457,11 +26441,6 @@ domain:dbshop.net
 domain:dbyun.net
 domain:dc-cn.com
 domain:dc0792.com
-domain:dc1-cert.ksn.kaspersky-labs.com
-domain:dc1-file.ksn.kaspersky-labs.com
-domain:dc1-pp.ksn.kaspersky-labs.com
-domain:dc1-st.ksn.kaspersky-labs.com
-domain:dc1.ksn.kaspersky-labs.com
 domain:dc625.com
 domain:dc8c1b13e8a9a886.com
 domain:dcarapi.com
@@ -26479,7 +26458,6 @@ domain:dcdkjx.com
 domain:dcdnx.com
 domain:dcement.com
 domain:dcexport.work
-domain:dcg.microsoft.com
 domain:dcgqt.com
 domain:dcgsi.com
 domain:dcgstd.com
@@ -26495,8 +26473,12 @@ domain:dcloud.xin
 domain:dcloudlive.com
 domain:dcloudlive.net
 domain:dclouds.cloud
+domain:dcloudsp.com
+domain:dcloudsp.net
 domain:dcloudstc.com
 domain:dcloudstc.net
+domain:dcloudvod.com
+domain:dcloudvod.net
 domain:dclygroup.com
 domain:dcmagcn.com
 domain:dcmk17.com
@@ -26979,10 +26961,17 @@ domain:devzeng.com
 domain:deweier.com
 domain:deweisi.net
 domain:dewmobile.net
+domain:dewu-inc.com
+domain:dewu-inner.com
+domain:dewu-inner.net
+domain:dewu.co
 domain:dewu.com
 domain:dewu.net
 domain:dewucdn.com
+domain:dewuhd.com
+domain:dewuhui.com
 domain:dewumall.com
+domain:dewuyouhui.com
 domain:dewx.net
 domain:dexejhyxh.com
 domain:dexi009.com
@@ -27696,7 +27685,6 @@ domain:discount-polska.store
 domain:discourse-studies.com
 domain:discoversources.com
 domain:discoveryriflescope.com
-domain:discussionschinese.apple.com
 domain:discuz.chat
 domain:discuz.com
 domain:discuz.net
@@ -27707,6 +27695,7 @@ domain:discuzlab.com
 domain:disenjn.com
 domain:dishang.com
 domain:dishen.com
+domain:dishu3.com
 domain:dishuge.com
 domain:dishuizhijia.com
 domain:disimy.com
@@ -28069,26 +28058,6 @@ domain:dningbo.com
 domain:dnion.com
 domain:dnjd.com
 domain:dnjsb.com
-domain:dnl-00.geo.kaspersky.com
-domain:dnl-01.geo.kaspersky.com
-domain:dnl-02.geo.kaspersky.com
-domain:dnl-03.geo.kaspersky.com
-domain:dnl-04.geo.kaspersky.com
-domain:dnl-05.geo.kaspersky.com
-domain:dnl-06.geo.kaspersky.com
-domain:dnl-07.geo.kaspersky.com
-domain:dnl-08.geo.kaspersky.com
-domain:dnl-09.geo.kaspersky.com
-domain:dnl-10.geo.kaspersky.com
-domain:dnl-11.geo.kaspersky.com
-domain:dnl-12.geo.kaspersky.com
-domain:dnl-13.geo.kaspersky.com
-domain:dnl-14.geo.kaspersky.com
-domain:dnl-15.geo.kaspersky.com
-domain:dnl-16.geo.kaspersky.com
-domain:dnl-17.geo.kaspersky.com
-domain:dnl-18.geo.kaspersky.com
-domain:dnl-19.geo.kaspersky.com
 domain:dnmall.com
 domain:dnmcn.com
 domain:dnnunion.com
@@ -28732,7 +28701,6 @@ domain:download.mlcc.google.com
 domain:download.tensorflow.google.com
 domain:download.visualstudio.microsoft.com
 domain:download.windowsupdate.com
-domain:downloaddispatch.itunes.apple.com
 domain:downloads.ltd
 domain:downok.com
 domain:downos.com
@@ -29054,6 +29022,7 @@ domain:du-xiaomai.com
 domain:du.biz
 domain:du7.com
 domain:du8.com
+domain:du8.ltd
 domain:dualaid.com
 domain:dualspace.com
 domain:dualspacetech.com
@@ -29381,6 +29350,7 @@ domain:dwforging.com
 domain:dwgbj.com
 domain:dwgszc.com
 domain:dwgwatch.com
+domain:dwhhd.com
 domain:dwhy.net
 domain:dwidc.com
 domain:dwinput.com
@@ -30245,11 +30215,9 @@ domain:edengjiang.com
 domain:edesson.com
 domain:edge-byted.com
 domain:edge-cluster-hk-pre.com
-domain:edge.geo.kaspersky.com
 domain:edgeceler.com
 domain:edgefn.net
 domain:edgegslb.com
-domain:edgekey88.net
 domain:edgemec.com
 domain:edgeone-ai-dev.com
 domain:edgeone-ai.com
@@ -30315,7 +30283,6 @@ domain:edty.com
 domain:edu-cj.com
 domain:edu-edu.com
 domain:edu-nw.com
-domain:edu.cn
 domain:edu.kg
 domain:edu03.com
 domain:edu1488.com
@@ -30907,7 +30874,6 @@ domain:eng24.com
 domain:engagelab.email
 domain:engeniustec.com
 domain:engeyuan.com
-domain:engkoo.com
 domain:engley.com
 domain:englibrary.com
 domain:english163.com
@@ -30987,10 +30953,8 @@ domain:enterprise-insights.dji.com
 domain:enterprise.dji.com
 domain:entertainment.dji.com
 domain:enthalpy.space
-domain:entitlements-edge.itunes.apple.com
 domain:entive.com
 domain:entstudy.com
-domain:enuomachinery.net
 domain:envi-ch.com
 domain:envisionagents.com
 domain:envisioncn.com
@@ -31441,6 +31405,7 @@ domain:euejia.com
 domain:eueui.com
 domain:eufc.org
 domain:euforums.com
+domain:eufycn.com
 domain:eui.cc
 domain:euibe.com
 domain:euino.com
@@ -31754,7 +31719,6 @@ domain:eyili.com
 domain:eyingchuang.com
 domain:eyingyubao.com
 domain:eyiwu.com
-domain:eyiyoxz.xyz
 domain:eyoodns.com
 domain:eyoogo.com
 domain:eyosc.com
@@ -32763,6 +32727,7 @@ domain:fengnayun.com
 domain:fengniao.com
 domain:fengniaohd.com
 domain:fengniaojianzhan.com
+domain:fengniaojipei.net
 domain:fengniaourl.com
 domain:fengone.com
 domain:fengpintech.com
@@ -32976,7 +32941,6 @@ domain:fibodata.com
 domain:fibrlink.net
 domain:ficochina.net
 domain:ficowshen.com
-domain:fides-pol.apple.com
 domain:fieldcommunicator.net
 domain:fifaschool.com
 domain:fifedu.com
@@ -33421,6 +33385,7 @@ domain:flwatertech.com
 domain:flxc.net
 domain:flxdns.com
 domain:flxzz.com
+domain:fly-airchina.com
 domain:fly-exp.com
 domain:fly-safe.dji.com
 domain:fly139.com
@@ -33479,7 +33444,6 @@ domain:fm918.net
 domain:fm960.net
 domain:fmbimg.com
 domain:fmcoprc.gov.mo
-domain:fmd360.com
 domain:fmetro.net
 domain:fmi33.com
 domain:fmjmm.com
@@ -33770,7 +33734,6 @@ domain:fphis.com
 domain:fphs.cc
 domain:fphs5.com
 domain:fpi-inc.com
-domain:fpinit.itunes.apple.com
 domain:fpliu.com
 domain:fpsace.com
 domain:fpsjk.com
@@ -33844,7 +33807,6 @@ domain:freelynet.com
 domain:freemancn.com
 domain:freemindworld.com
 domain:freemoban.com
-domain:freemudgame.com
 domain:freemypay.com
 domain:freeoa.net
 domain:freeovp.com
@@ -34245,6 +34207,7 @@ domain:funcdn.com
 domain:funcrea.com
 domain:functionads.com
 domain:functionaltextilesshanghai.com
+domain:functiongraph.run
 domain:functorz.com
 domain:fund001.com
 domain:fundebug.com
@@ -35832,7 +35795,6 @@ domain:geeseteam.com
 domain:geesic.com
 domain:geespace.com
 domain:geetest.com
-domain:geetest.datasink.sensorsdata.cn
 domain:geevisit.com
 domain:geewaza.com
 domain:geexek.com
@@ -35994,6 +35956,7 @@ domain:get233.com
 domain:getddhospi.com
 domain:getehu.com
 domain:getelighting.com
+domain:getfeishu.com
 domain:getgetai.com
 domain:gethover.com
 domain:getiis.com
@@ -36002,6 +35965,7 @@ domain:getmarkman.com
 domain:getpm.com
 domain:getquicker.net
 domain:getrebuild.com
+domain:getsays.com
 domain:getsurfboard.com
 domain:gettopacoustic.com
 domain:getu.fun
@@ -36253,7 +36217,6 @@ domain:gho5.com
 domain:ghoffice.com
 domain:ghost-him.com
 domain:ghost11.com
-domain:ghost32.net
 domain:ghost64.com
 domain:ghostchu.com
 domain:ghostoact.com
@@ -36314,6 +36277,8 @@ domain:giffox.com
 domain:gifhome.com
 domain:gifpay.com
 domain:gifshow.com
+domain:giftatdw.com
+domain:giftattoday.com
 domain:giftres.com
 domain:giftsbeijing.com
 domain:gifu-pr.com
@@ -37367,7 +37332,6 @@ domain:gps16888.com
 domain:gpsbao.com
 domain:gpsgx.net
 domain:gpslook.net
-domain:gpsonextra.net
 domain:gpsoo.net
 domain:gpsov.com
 domain:gpspw.net
@@ -37535,7 +37499,6 @@ domain:grouphx.com
 domain:groupjh.com
 domain:groupjx.com
 domain:grouplus.com
-domain:groupshenxi.com
 domain:growatt.com
 domain:growful.com
 domain:growingio.com
@@ -37629,7 +37592,6 @@ domain:gsp5-cn.ls.apple.com
 domain:gsp85-cn-ssl.ls.apple.com
 domain:gspaceteam.com
 domain:gspe11-2-cn-ssl.ls.apple.com
-domain:gspe12-cn-ssl.ls.apple.com
 domain:gspe19-2-cn-ssl.ls-apple.com.akadns.net
 domain:gspe19-2-cn-ssl.ls.apple.com
 domain:gspe19-cn-ssl.ls.apple.com
@@ -37638,7 +37600,6 @@ domain:gspe19-cn.ls.apple.com
 domain:gspe21-ssl.ls.apple.com
 domain:gspe35-ssl.ls.apple.com
 domain:gspe79-cn-ssl.ls.apple.com
-domain:gspe85-cn-ssl.ls.apple.com
 domain:gspst.com
 domain:gspt.com
 domain:gspxonline.com
@@ -41215,7 +41176,6 @@ domain:hallofix.com
 domain:halobear.com
 domain:halomobi.com
 domain:halopepper.com
-domain:halsplastics.com
 domain:haluan2u.com
 domain:haluoha.com
 domain:haluolinks.com
@@ -41457,7 +41417,6 @@ domain:hao245.com
 domain:hao251.com
 domain:hao268.com
 domain:hao315.com
-domain:hao353.com
 domain:hao360.com
 domain:hao3gp.com
 domain:hao5.net
@@ -41645,7 +41604,6 @@ domain:haosf.com
 domain:haosf.net
 domain:haoshangqi.com
 domain:haoshanxi.com
-domain:haosheng168.com
 domain:haoshengmall.com
 domain:haoshengyin.org
 domain:haoshenqi.com
@@ -41770,8 +41728,11 @@ domain:hapco-cn.com
 domain:hapg-hitachi.com
 domain:hapi123.net
 domain:hapids.com
+domain:hapierxia.com
 domain:hapigo.com
 domain:hapingapp.com
+domain:hapipixia.com
+domain:hapiyixia.com
 domain:hapjs.org
 domain:haplat.net
 domain:happi123.com
@@ -42785,7 +42746,6 @@ domain:hellocq.net
 domain:hellodive.com
 domain:hellof1.com
 domain:helloflask.com
-domain:hellofontpreview.oss-cn-beijing.aliyuncs.com
 domain:hellogame.net
 domain:hellogithub.com
 domain:hellogitlab.com
@@ -42809,7 +42769,6 @@ domain:hellotw.com
 domain:hellotyping.com
 domain:helloweba.net
 domain:hellowebfont.com
-domain:hellowebfonts.oss-cn-beijing.aliyuncs.com
 domain:hellowgame.com
 domain:helloworld.net
 domain:helloxkb.com
@@ -43100,7 +43059,6 @@ domain:heytea.com
 domain:heythings-iot.com
 domain:heytime.com
 domain:heyuanxw.com
-domain:heyuedi.com
 domain:heyun100.com
 domain:heyunnet.com
 domain:heywhale.com
@@ -44840,7 +44798,6 @@ domain:hosowin.com
 domain:hospit.net
 domain:hospital-cqjs.com
 domain:hospital-cqmu.com
-domain:hospital.pku.edu.cn
 domain:hospital2.com
 domain:hospitalkg.com
 domain:hospitalshy.com
@@ -44884,6 +44841,7 @@ domain:hotent.xyz
 domain:hotgamehl.com
 domain:hotgopark.com
 domain:hotiis.com
+domain:hotjk007.asia
 domain:hotkidclub.com
 domain:hotking.com
 domain:hotlcd.com
@@ -47581,7 +47539,6 @@ domain:i-weichuan.com
 domain:i-xiaohaibao.com
 domain:i-xinnuo.com
 domain:i-xoron.com
-domain:i.pki.goog
 domain:i.survey.lenovo.com
 domain:i0.pub
 domain:i007.vip
@@ -47748,7 +47705,9 @@ domain:ibb2b.com
 domain:ibbwhat.com
 domain:ibcet.org
 domain:ibczy.com
+domain:ibdxiguaimg.com
 domain:ibdxigualive.com
+domain:ibdxiguastatic.com
 domain:ibdxiguavod.com
 domain:ibee360.com
 domain:ibeidiao.com
@@ -48254,6 +48213,7 @@ domain:idong.ren
 domain:idongde.com
 domain:idongdong.com
 domain:idongniu.com
+domain:idonguapi.com
 domain:idongzhi.com
 domain:idooshu.com
 domain:idosend.com
@@ -48810,6 +48770,7 @@ domain:iloveopened.com
 domain:ilovezuan.com
 domain:ilovezz.com
 domain:ilucky.net
+domain:iluckysf.net
 domain:iluezhi.com
 domain:ilufan.com
 domain:iluhang.com
@@ -48845,7 +48806,6 @@ domain:imageplusplus.net
 domain:imagepy.org
 domain:imagerjt.com
 domain:images-cache.com
-domain:images-cn-8.ssl-images-amazon.com
 domain:images-cn.ssl-images-amazon.com
 domain:images.apple.com.edgekey.net.globalredir.akadns.net
 domain:images3.tripcdn.com
@@ -49105,10 +49065,8 @@ domain:inabr.com
 domain:inad.com
 domain:inadvanceof.com
 domain:inaink.com
+domain:inanguapi.com
 domain:inapi.lenovo.com
-domain:inappcheck-cn.itunes-apple.com.akadns.net
-domain:inappcheck-lb.itunes-apple.com.akadns.net
-domain:inappcheck.itunes.apple.com
 domain:inav.site
 domain:inbeing.net
 domain:inbilin.com
@@ -49240,8 +49198,6 @@ domain:init-p01st.push.apple.com
 domain:init-s01st-lb.push-apple.com.akadns.net
 domain:init-s01st.push.apple.com
 domain:init.ess.apple.com
-domain:init.gc-lb.apple.com.akadns.net
-domain:init.gc.apple.com
 domain:init.itunes.apple.com
 domain:init.itunes.apple.com.mwcname.com
 domain:initaa.com
@@ -49498,7 +49454,6 @@ domain:ios114.com
 domain:ios222.com
 domain:ios28.com
 domain:ios98.com
-domain:iosapps.itunes.apple.com
 domain:iosapps.itunes.g.aaplimg.com
 domain:iosask.com
 domain:ioser.fun
@@ -50353,6 +50308,7 @@ domain:ixiaochengxu.cc
 domain:ixiaoma.com
 domain:ixiatxt.com
 domain:ixigua.com
+domain:ixiguapi.com
 domain:ixiguavideo.com
 domain:iximo.com
 domain:ixingfei.com
@@ -50578,7 +50534,6 @@ domain:janezt.com
 domain:jangho.com
 domain:janpn.com
 domain:janrain.biz
-domain:janrainservices.com
 domain:jansonco.com
 domain:jansportchina.com
 domain:japanhr.com
@@ -52483,7 +52438,6 @@ domain:jita5.com
 domain:jitaba.net
 domain:jitabang.com
 domain:jitadaren.com
-domain:jitadog.com
 domain:jitailian.com
 domain:jitaivalve.com
 domain:jitangcn.com
@@ -53515,7 +53469,6 @@ domain:jrzp.com
 domain:js-aeg.com
 domain:js-aerfa.com
 domain:js-cct.com
-domain:js-cdn.music.apple.com
 domain:js-cxjt.com
 domain:js-dw.com
 domain:js-emap.com
@@ -54361,6 +54314,7 @@ domain:junengdingli.com
 domain:juneyao.com
 domain:juneyaoair.com
 domain:juneyaoairlines.com
+domain:juneyaotravelvolc.com
 domain:junezx.com
 domain:junfull.com
 domain:jungewang.com
@@ -55426,7 +55380,6 @@ domain:kanyixue.com
 domain:kanyouxi.com
 domain:kanyouxi.tv
 domain:kanyun.com
-domain:kanzhekou.com
 domain:kanzhun.com
 domain:kanzuixian.com
 domain:kao100.com
@@ -56313,7 +56266,6 @@ domain:klxuexi.com
 domain:klyang.com
 domain:klzhlogistics.com
 domain:km.com
-domain:km.support.apple.com
 domain:km10z.net
 domain:km169.net
 domain:km1818.com
@@ -56680,30 +56632,6 @@ domain:ksmmed.com
 domain:ksmobile.com
 domain:ksmobile.net
 domain:ksmq5a9kxzmr.com
-domain:ksn-cinfo-geo.kaspersky-labs.com
-domain:ksn-cinfo.geoksn.kaspersky.com
-domain:ksn-crypto-info-geo.kaspersky-labs.com
-domain:ksn-crypto-kas-geo.kaspersky-labs.com
-domain:ksn-crypto-tcert-geo.kaspersky-labs.com
-domain:ksn-crypto-url-geo.kaspersky-labs.com
-domain:ksn-crypto-verdict-geo.kaspersky-labs.com
-domain:ksn-crypto-wifiplus-geo.kaspersky-labs.com
-domain:ksn-crypto-wifiplus.geoksn.kaspersky.com
-domain:ksn-dc1-cert.geoksn.kaspersky.com
-domain:ksn-dc1-file.geoksn.kaspersky.com
-domain:ksn-dc1.geoksn.kaspersky.com
-domain:ksn-file-geo.kaspersky-labs.com
-domain:ksn-file.geoksn.kaspersky.com
-domain:ksn-info-geo.kaspersky-labs.com
-domain:ksn-info.geoksn.kaspersky.com
-domain:ksn-kas.geoksn.kaspersky.com
-domain:ksn-mdr.geoksn.kaspersky.com
-domain:ksn-tcert-geo.kaspersky-labs.com
-domain:ksn-tcert.geoksn.kaspersky.com
-domain:ksn-url-geo.kaspersky-labs.com
-domain:ksn-url.geoksn.kaspersky.com
-domain:ksn-verdict-geo.kaspersky-labs.com
-domain:ksn-verdict.geoksn.kaspersky.com
 domain:ksndsa.com
 domain:ksnows.com
 domain:ksoapp.com
@@ -56877,6 +56805,7 @@ domain:kuaile8.com
 domain:kuaile800.com
 domain:kuailedo.com
 domain:kuailelunwen.com
+domain:kuailepipixia.com
 domain:kuailetongyao.com
 domain:kuailexs.com
 domain:kuailexue.com
@@ -57830,6 +57759,7 @@ domain:larkapp.com
 domain:larkcloud.com
 domain:larkcloud.net
 domain:larkfn.com
+domain:larkmeetings.com
 domain:larkoffice.com
 domain:larkofficeapp-boe.com
 domain:larkofficeapp-pre.com
@@ -57840,10 +57770,16 @@ domain:larkofficeimg.com
 domain:larkofficepkg.com
 domain:larkofficepre.com
 domain:larkroad.com
+domain:larkrooms.com
+domain:larksuite-pre.com
 domain:larksuite.com
+domain:larksuite.com.ttdns1.com
+domain:larksuite.com.ttdns2.com
 domain:larksuitecdn.com
 domain:larksuiteimg-boe.com
 domain:larksuiteimg-pre.com
+domain:larksuiteimg.com
+domain:larkvc.com
 domain:larkworld.com
 domain:larmace.com
 domain:larryms.com
@@ -58015,7 +57951,6 @@ domain:lccz.com
 domain:lcdfans.com
 domain:lcdhome.net
 domain:lcdtz.com
-domain:lcdushi.com
 domain:lcdwiki.com
 domain:lcdzsww.com
 domain:lcenn.com
@@ -58029,7 +57964,6 @@ domain:lcgdbzz.org
 domain:lcgjcj.com
 domain:lcgod.com
 domain:lchdf.work
-domain:lchfunv.xyz
 domain:lchot.com
 domain:lchzzs.com
 domain:lciuyou.com
@@ -58538,6 +58472,7 @@ domain:lets-study.com
 domain:letschuhai.com
 domain:letsfilm.org
 domain:letsgaga.com
+domain:letsign.com
 domain:letsinno.com
 domain:letssepub.com
 domain:letsvisa.com
@@ -59247,6 +59182,7 @@ domain:lingkuyun.com
 domain:lingla.com
 domain:linglingkaimen.com
 domain:linglingmo.site
+domain:linglong.space
 domain:linglongart.com
 domain:linglonglife.com
 domain:linglongtech.com
@@ -60090,7 +60026,12 @@ domain:loftcn.com
 domain:lofter.com
 domain:lofu.net
 domain:log-research.com
+domain:log-sdk.gifshow.com
 domain:log-smart.lenovo.com
+domain:log3-applog-hl.fqnovel.com
+domain:log3-applog.fqnovel.com
+domain:log5-applog-hl.fqnovel.com
+domain:log5-applog.fqnovel.com
 domain:logacg.com
 domain:logclub.com
 domain:logi.im
@@ -60561,7 +60502,6 @@ domain:lslfs.com
 domain:lslgzn.com
 domain:lsmaps.com
 domain:lsmtjy.com
-domain:lsmzt.cc
 domain:lsnm.com
 domain:lsoos.com
 domain:lsplayer.com
@@ -60658,7 +60598,6 @@ domain:ltswxy.com
 domain:lttconn.com
 domain:lttmgc.com
 domain:lttvip.com
-domain:ltwkw.com
 domain:ltwy.com
 domain:ltxbbs.com
 domain:ltxhglass.com
@@ -60733,6 +60672,7 @@ domain:luckychipsmaster.com
 domain:luckycoffee.com
 domain:luckycup.com
 domain:luckyop.com
+domain:luckysf.net
 domain:luckyuyin.com
 domain:luckyxp.net
 domain:lucode.net
@@ -60785,6 +60725,7 @@ domain:lujiaming.com
 domain:lujiandairy.com
 domain:lujianxin.com
 domain:lujiazuiforum.org
+domain:lujincaifu.com
 domain:lujingtao.com
 domain:lujiya.com
 domain:lujun9972.win
@@ -60963,7 +60904,6 @@ domain:luzhou.net
 domain:luzhoubs.com
 domain:luzhoufood.com
 domain:luzhouok.com
-domain:lv.queniujq.cn
 domain:lv96.com
 domain:lvanol.com
 domain:lvbad.com
@@ -60973,7 +60913,6 @@ domain:lvbeijingtour.com
 domain:lvbenma.com
 domain:lvbitte.com
 domain:lvbogas.com
-domain:lvcampaign.com
 domain:lvcchong.com
 domain:lvchanghuanbao.com
 domain:lvchayun.com
@@ -61003,7 +60942,6 @@ domain:lvjunzx.com
 domain:lvkcn.com
 domain:lvke.wiki
 domain:lvkhouse.com
-domain:lvkun.site
 domain:lvluowang.com
 domain:lvlvlvyou.com
 domain:lvmae.com
@@ -61142,6 +61080,7 @@ domain:lxns.net
 domain:lxny.vip
 domain:lxq7t234u.shop
 domain:lxqrmyy.com
+domain:lxqskj.com
 domain:lxrcsc.com
 domain:lxsales.com
 domain:lxsec.com
@@ -61212,6 +61151,8 @@ domain:lycs-arc.com
 domain:lyd-china.com
 domain:lyd6688.com
 domain:lydaas.com
+domain:lydaas.net
+domain:lydass.net
 domain:lydezx.net
 domain:lydfyy.com
 domain:lydhb888.com
@@ -62072,6 +62013,7 @@ domain:maobugames.com
 domain:maodou.com
 domain:maodouapp.com
 domain:maodouketang.com
+domain:maoer.com
 domain:maoercdn.com
 domain:maoflag.net
 domain:maogang.com
@@ -62141,8 +62083,8 @@ domain:maple.ren
 domain:maplecheck.tech
 domain:maplef.net
 domain:mapmapping.com
+domain:mappcloud.com
 domain:maproelec.com
-domain:maps.apple.com
 domain:maptalks.com
 domain:mapvq.com
 domain:maqinnews.com
@@ -62544,7 +62486,6 @@ domain:mdouwz.com
 domain:mdown.asia
 domain:mdpda.com
 domain:mdpetrotech.com
-domain:mdr.ksn.kaspersky-labs.com
 domain:mdrmyy.com
 domain:mdsin.com
 domain:mdsmos.com
@@ -63846,7 +63787,6 @@ domain:mirrors.yun-idc.com
 domain:misaka.center
 domain:misakamoe.com
 domain:misall.com
-domain:misc-assets.itunes.apple.com
 domain:miscd.com
 domain:mishang.com
 domain:mishangkeji.com
@@ -64455,7 +64395,6 @@ domain:montres8.com
 domain:monv.com
 domain:monxin.com
 domain:moocollege.com
-domain:moocs.unipus.cn
 domain:mooctest.net
 domain:moodmoon.com
 domain:moodoon.com
@@ -64752,7 +64691,6 @@ domain:mscodecloud.com
 domain:msd-facing.com
 domain:msddp.com
 domain:msdkpass.com
-domain:msdn.download.prss.microsoft.com
 domain:msdnwogaosuni.com
 domain:msdnxitong.com
 domain:msdpmarathon.com
@@ -64986,8 +64924,6 @@ domain:musicedu8.com
 domain:musiceol.com
 domain:musicgw.com
 domain:musiclemon.net
-domain:musicstatus.itunes.apple.com
-domain:musicstatus.music.apple.com
 domain:musiness.vip
 domain:muslimwww.com
 domain:mussgirl.store
@@ -65039,7 +64975,6 @@ domain:mv8.net
 domain:mvad.com
 domain:mvashanghai.org
 domain:mvhere.com
-domain:mvod.itunes.apple.com
 domain:mvorgexv.com
 domain:mvote.net
 domain:mvpdj.com
@@ -65178,7 +65113,6 @@ domain:myanmarembassy.com
 domain:myanmarembassybeijing.com
 domain:myanonamouse.net
 domain:myapp.com
-domain:myapp.itunes.apple.com
 domain:myapp.ltd
 domain:myaqsh.com
 domain:myarena7.com
@@ -65197,7 +65131,6 @@ domain:mybxg.com
 domain:mycaidan.com
 domain:mycaigou.com
 domain:mycaijing.com
-domain:mycall.click
 domain:mycar58.com
 domain:mycaraok.com
 domain:mycarbar.com
@@ -65210,7 +65143,6 @@ domain:mychuguan.com
 domain:mychunyan.net
 domain:myckjr.com
 domain:mycleanmymac.com
-domain:mycloudnas.com
 domain:mycloudstudy.com
 domain:myclub2.com
 domain:mycnc.org
@@ -65548,7 +65480,6 @@ domain:mzsemi.com
 domain:mzsmn.com
 domain:mzsrmyy.com
 domain:mzssysmyxgs.com
-domain:mzstorekit.itunes.apple.com
 domain:mzsvn.com
 domain:mztgame.com
 domain:mztspa.com
@@ -65563,6 +65494,10 @@ domain:mzyfz.com
 domain:mzyjfcn.com
 domain:mzyun.ren
 domain:mzyunyin.com
+domain:mzyyfck.com
+domain:mzyygb.com
+domain:mzyygk.com
+domain:mzyyzl.com
 domain:mzyz.com
 domain:mzzhgcc.com
 domain:mzzjw.com
@@ -65590,7 +65525,6 @@ domain:na-mexico-1.myhuaweicloud.com
 domain:naaln.com
 domain:nabel.cc
 domain:nabluemedia.com
-domain:naboyi.com
 domain:nabucuo.com
 domain:nac88.com
 domain:nachuan.com
@@ -65950,7 +65884,6 @@ domain:nbmzyl.com
 domain:nbmzyy.com
 domain:nbnnn.xyz
 domain:nbocc.com
-domain:nbocqdm.xyz
 domain:nbosco.com
 domain:nbpathcent.org
 domain:nbpmia.com
@@ -66006,6 +65939,7 @@ domain:nbyeda.com
 domain:nbyjrf.com
 domain:nbyouth.com
 domain:nbyyz.com
+domain:nbyzfeyy.com
 domain:nbyzyy.com
 domain:nbzhuzhai.com
 domain:nbzjpc.com
@@ -66136,6 +66070,7 @@ domain:neets.cc
 domain:neeu.com
 domain:nei.tm
 domain:neigou.com
+domain:neihancommunity.com
 domain:neihancommunity.net
 domain:neihandiantai.com
 domain:neihanfly.com
@@ -66278,7 +66213,6 @@ domain:neusncp.com
 domain:neusoft.com
 domain:neusoftmedical.com
 domain:neutrontek.com
-domain:neux.studio
 domain:nevem.com
 domain:new-elegance.com
 domain:new-mobi.com
@@ -68288,7 +68222,6 @@ domain:o-hr.com
 domain:o-n-e-dns.com
 domain:o-netcom.com
 domain:o-star.cc
-domain:o.pki.goog
 domain:o0310o.com
 domain:o0o0w.com
 domain:o136.com
@@ -68305,7 +68238,6 @@ domain:o2oexpo.com
 domain:o2onet.com
 domain:o2packs.com
 domain:o2pcn.com
-domain:o365cn.com
 domain:o37o.net
 domain:o3community.web03.huawei.akadns99.net
 domain:o3ndix.com
@@ -68407,6 +68339,7 @@ domain:ocsp2.globalsign.com
 domain:ocssaas.com
 domain:oct-asia.com
 domain:oct-cts.com
+domain:octavedge.com
 domain:octbay.com
 domain:octcommercial.com
 domain:octeshow.com
@@ -68453,7 +68386,6 @@ domain:oempromo.com
 domain:oemresource.com
 domain:oemsoc.download.prss.microsoft.com
 domain:oemsocuat.download.prss.microsoft.com
-domain:oemssl.cn.cdn.cloudflare.net
 domain:oemxitong.com
 domain:oend.net
 domain:oeob.net
@@ -68640,7 +68572,6 @@ domain:oldmanemu.org
 domain:oldmantvg.net
 domain:oldpan.me
 domain:ole-vod.com
-domain:olecn.com
 domain:oleoad.com
 domain:oli-wolong.com
 domain:oliannews.com
@@ -68913,7 +68844,6 @@ domain:opencitybrain.org
 domain:opencloudgpt.online
 domain:opencloudos.org
 domain:opencloudos.tech
-domain:opencourse.pku.edu.cn
 domain:opencourt.vip
 domain:opendatalab.com
 domain:opendns123.com
@@ -68985,6 +68915,8 @@ domain:oppein.com
 domain:opplestore.com
 domain:oppo.com
 domain:oppo.mobi
+domain:oppocolor.com
+domain:oppocoloros.com
 domain:oppodigital.com
 domain:oppoer.me
 domain:oppofind.com
@@ -69094,6 +69026,7 @@ domain:orientzj.com
 domain:orientzr.com
 domain:orifound.com
 domain:origin-a.akamaihd.ne
+domain:origin-a.akamaihd.net
 domain:originalimg.com
 domain:originalkindergarten.com
 domain:originalstatic.com
@@ -69187,7 +69120,6 @@ domain:osvlabs.com
 domain:osw3c.com
 domain:oswhy.com
 domain:osx.cx
-domain:osxapps.itunes.apple.com
 domain:osxapps.itunes.g.aaplimg.com
 domain:osxxy.com
 domain:osyunwei.com
@@ -69439,57 +69371,29 @@ domain:p-pass.com
 domain:p-sig-dom.com
 domain:p-sig-dom.net
 domain:p.biz
-domain:p00.upd.kaspersky.com
-domain:p01.upd.kaspersky.com
-domain:p02.upd.kaspersky.com
 domain:p023.com
-domain:p03.upd.kaspersky.com
 domain:p0371.com
-domain:p04.upd.kaspersky.com
 domain:p0431.com
 domain:p04e.com
-domain:p05.upd.kaspersky.com
-domain:p06.upd.kaspersky.com
-domain:p07.upd.kaspersky.com
-domain:p08.upd.kaspersky.com
-domain:p09.upd.kaspersky.com
 domain:p0y.com
-domain:p1-juejin.byteimg.com
 domain:p1.com
-domain:p10.upd.kaspersky.com
-domain:p11.upd.kaspersky.com
-domain:p12.upd.kaspersky.com
 domain:p12345.com
-domain:p13.upd.kaspersky.com
-domain:p14.upd.kaspersky.com
-domain:p15.upd.kaspersky.com
-domain:p16.upd.kaspersky.com
-domain:p17.upd.kaspersky.com
-domain:p18.upd.kaspersky.com
-domain:p19.upd.kaspersky.com
-domain:p2-juejin.byteimg.com
 domain:p2cdn.com
 domain:p2hp.com
 domain:p2p001.com
 domain:p2peye.com
 domain:p2psearchers.com
-domain:p3-juejin.byteimg.com
-domain:p3-novel.byteimg.com
-domain:p4-juejin.byteimg.com
+domain:p3-ad-sign.byteimg.com
 domain:p4pfile.com
 domain:p4pp.com
-domain:p5-juejin.byteimg.com
 domain:p555.cc
 domain:p5w.net
-domain:p6-juejin.byteimg.com
-domain:p6-novel.byteimg.com
+domain:p6-ad-sign.byteimg.com
 domain:p6air.com
 domain:p6sai.com
-domain:p7-juejin.byteimg.com
-domain:p8-juejin.byteimg.com
 domain:p80.net
 domain:p8games.com
-domain:p9-juejin.byteimg.com
+domain:p9-ad-sign.byteimg.com
 domain:p96q3p1m93.world
 domain:pa.ci
 domain:pa18.com
@@ -69645,6 +69549,7 @@ domain:pandainc.cc
 domain:pandapaint.net
 domain:pandara.xyz
 domain:pandaremit.com
+domain:pandarzli.com
 domain:pandateacher.com
 domain:pandax.wiki
 domain:pandolia.net
@@ -69982,9 +69887,7 @@ domain:pcyangguangban.com
 domain:pcz.net
 domain:pczhi.com
 domain:pd-italent.com
-domain:pd-nk.itunes.apple.com
 domain:pd-sts.com
-domain:pd.itunes.apple.com
 domain:pd.itunes.apple.com.mwcname.com
 domain:pd120.com
 domain:pd17.com
@@ -70137,6 +70040,7 @@ domain:pengyaou.com
 domain:pengyihotel.com
 domain:pengyou.com
 domain:pengyou.net
+domain:pengyoudewu.com
 domain:pengyoukan.com
 domain:pengyuanled.com
 domain:pengyuwei.net
@@ -70239,6 +70143,8 @@ domain:pgive.com
 domain:pgjcqm.com
 domain:pgjxo.com
 domain:pgl-world.com
+domain:pglstatp-sdk-toutiao.com
+domain:pglstatp-snssdk-toutiao.com
 domain:pglstatp-toutiao-b.com
 domain:pglstatp-toutiao.com
 domain:pgmcatalyst.com
@@ -70302,6 +70208,7 @@ domain:phodal.com
 domain:phoemix.net
 domain:phoenix-ea.com
 domain:phoenixfilters.net
+domain:phoenixmiles.com
 domain:phoenixtea.org
 domain:phoenixtv.com
 domain:phoent.com
@@ -70605,7 +70512,6 @@ domain:pinyafang.com
 domain:pinyinxiang.com
 domain:pinyuan.cc
 domain:pinyuew.com
-domain:pinyuncloud.com
 domain:pinzhi365.com
 domain:pinzhikeji.net
 domain:pinzs.com
@@ -70631,6 +70537,7 @@ domain:pipipifa.com
 domain:pipishu.com
 domain:pipiti.com
 domain:pipix.com
+domain:pipixiaha.com
 domain:pipixue.com
 domain:pipsemi.com
 domain:pipuda.com
@@ -70653,6 +70560,7 @@ domain:pixiaojiang.com
 domain:pixivic.com
 domain:pixpark.net
 domain:piyanzi.com
+domain:piyipiba.com
 domain:pj-666.com
 domain:pj-road.com
 domain:pj.com
@@ -70747,14 +70655,11 @@ domain:plateno.cc
 domain:plateno.com
 domain:platenogroup.com
 domain:platform-cn.com
-domain:platform.dell.com
 domain:platinum-traveller.com
 domain:platinumchina.com
 domain:play-analytics.com
 domain:play.craft.moe
-domain:play.itunes.apple.com
 domain:play.itunes.apple.com.mwcname.com
-domain:play.music.apple.com
 domain:play68.com
 domain:play700.com
 domain:play920.com
@@ -70890,8 +70795,6 @@ domain:poco.net
 domain:pocomagnetic.com
 domain:pocsuite.org
 domain:podcast.xyz
-domain:podcasts.apple.com
-domain:podcasts.itunes.apple.com
 domain:podfest.tech
 domain:podinns.com
 domain:podjiasu.org
@@ -70904,7 +70807,11 @@ domain:pohover.com
 domain:poikm.com
 domain:point-memory.com
 domain:poiuytw.com
+domain:poizon-inner.com
+domain:poizon-inner.net
+domain:poizon-support.com
 domain:poizon.com
+domain:poizon.net
 domain:poj.org
 domain:pojianyunfu.com
 domain:poke203.com
@@ -71036,7 +70943,6 @@ domain:postpony.com
 domain:posyn.com
 domain:poszjia.com
 domain:potalapalace.com
-domain:potassiumnitrate-zx.com
 domain:potensic.com
 domain:potevio.com
 domain:potianji.net
@@ -71201,6 +71107,7 @@ domain:ppwfund.com
 domain:ppwow.cc
 domain:ppwwyyxx.com
 domain:ppx520.com
+domain:ppxhhh.com
 domain:ppxiaoshuowang.com
 domain:ppximg.com
 domain:ppxm.com
@@ -73068,7 +72975,6 @@ domain:qkeke.com
 domain:qkhg.com
 domain:qking.ink
 domain:qkisp.com
-domain:qkixeld.xyz
 domain:qkkj88.com
 domain:qkkjd.com
 domain:qkl234.com
@@ -73534,7 +73440,6 @@ domain:qu247.com
 domain:qu67.com
 domain:qua.com
 domain:quaita.com
-domain:qualcomm.cn.cdn.cloudflare.net
 domain:qualtekgz.com
 domain:quan.mx
 domain:quan007.com
@@ -73615,7 +73520,6 @@ domain:quanzhougastronomy.com
 domain:quanzhua.com
 domain:quanziapp.com
 domain:quaolai.com
-domain:quark.cn
 domain:quarkbook.com
 domain:quarkers.com
 domain:quartzhy.com
@@ -73639,7 +73543,6 @@ domain:qudayun.com
 domain:qudian.com
 domain:qudingshui.com
 domain:qudong.com
-domain:qudong51.net
 domain:qudong9.com
 domain:qudou100.com
 domain:qudushu.com
@@ -73741,7 +73644,6 @@ domain:queniujd.com
 domain:queniuje.com
 domain:queniujf.com
 domain:queniujg.com
-domain:queniujq.cn
 domain:queniujq.com
 domain:queniujz.com
 domain:queniukk.com
@@ -74391,7 +74293,6 @@ domain:radar-ev.com
 domain:radiate-electronics.com
 domain:radida.com
 domain:radilush.com
-domain:radio.itunes.apple.com
 domain:radio1964.com
 domain:radio366.com
 domain:radiotj.com
@@ -74560,7 +74461,6 @@ domain:rayuu.com
 domain:rayvision-tech.com
 domain:rayvision.com
 domain:raywit.com
-domain:razerapi.com
 domain:razerid-assets-staging.razerzone.com
 domain:razerid-assets.razerzone.com
 domain:razersynapse.com
@@ -74698,6 +74598,7 @@ domain:realks.com
 domain:realliniot.com
 domain:realmax-sh.com
 domain:realme.com
+domain:realme.net
 domain:realmebbs.com
 domain:realmemobile.com
 domain:realmofswords.com
@@ -74812,7 +74713,6 @@ domain:refineidea.com
 domain:refire.com
 domain:refond.com
 domain:reformdata.org
-domain:refresh-bkg.activation-v2.kaspersky.com
 domain:reg.lenovo.com
 domain:reg007.com
 domain:regal-marathon.com
@@ -75310,6 +75210,7 @@ domain:rnhospital.com
 domain:rnhy.net
 domain:rnmachine.com
 domain:rnote.com
+domain:ro.com
 domain:ro1029mango.com
 domain:ro50.com
 domain:road-group.com
@@ -75654,6 +75555,10 @@ domain:rtfcpa.com
 domain:rtfund.com
 domain:rtfzfl.com
 domain:rthpc.com
+domain:rtlog3-applog-hl.fqnovel.com
+domain:rtlog3-applog.fqnovel.com
+domain:rtlog5-applog-hl.fqnovel.com
+domain:rtlog5-applog.fqnovel.com
 domain:rtmap.com
 domain:rtmobi.cc
 domain:rtprc.org
@@ -76053,48 +75958,23 @@ domain:s-yue.com
 domain:s-zone.com
 domain:s.mzstatic.com
 domain:s.xyz
-domain:s00.upd.kaspersky.com
-domain:s01.upd.kaspersky.com
-domain:s02.upd.kaspersky.com
-domain:s03.upd.kaspersky.com
-domain:s04.upd.kaspersky.com
-domain:s05.upd.kaspersky.com
 domain:s0599.com
-domain:s06.upd.kaspersky.com
-domain:s07.upd.kaspersky.com
-domain:s08.upd.kaspersky.com
-domain:s09.upd.kaspersky.com
 domain:s0nnet.com
 domain:s0p6s02x28.com
-domain:s1.mzstatic.com
-domain:s10.upd.kaspersky.com
 domain:s10000.com
-domain:s11.upd.kaspersky.com
-domain:s12.upd.kaspersky.com
-domain:s13.upd.kaspersky.com
 domain:s135.com
-domain:s14.upd.kaspersky.com
-domain:s15.upd.kaspersky.com
-domain:s16.upd.kaspersky.com
 domain:s163.com
-domain:s17.upd.kaspersky.com
-domain:s18.upd.kaspersky.com
-domain:s19.upd.kaspersky.com
 domain:s1979.com
 domain:s1craft.com
 domain:s1mplecode.com
 domain:s1ths95f1r.cc
-domain:s2.mzstatic.com
 domain:s2ceda.com
 domain:s2cinc.com
 domain:s2g2b2c.com
-domain:s3.mzstatic.com
 domain:s361.com
 domain:s369.com
-domain:s4.mzstatic.com
 domain:s4g5.com
 domain:s4yd.com
-domain:s5.mzstatic.com
 domain:s575.com
 domain:s5ex.com
 domain:s5s5.me
@@ -77520,9 +77400,7 @@ domain:sdzx.net
 domain:sdzydfy.com
 domain:sdzzdzkj.com
 domain:se-edge.itunes-apple.com
-domain:se-edge.itunes.apple.com
 domain:se-edge.itunes.apple.com.mwcname.com
-domain:se2.itunes.apple.com
 domain:sea-group.org
 domain:sea-gullmall.com
 domain:seaarea.com
@@ -77546,13 +77424,14 @@ domain:sealien.net
 domain:sealimg.com
 domain:sealion360.com
 domain:sealos.run
+domain:sealsuite.com
+domain:sealsuite.net
 domain:sealyun.com
 domain:seamaty.com
 domain:seaning.com
 domain:seanya.com
 domain:seanyxie.com
 domain:seapsoft.com
-domain:search.itunes.apple.com
 domain:search.itunes.apple.com.mwcname.com
 domain:search616.com
 domain:searchpstatp.com
@@ -77609,7 +77488,6 @@ domain:secrss.com
 domain:secrui.com
 domain:secsilo.com
 domain:sectigochina.com
-domain:sectigochina.com.cdn.cloudflare.net
 domain:secu100.net
 domain:secure-chasle026.ink
 domain:secure-chasle029.wiki
@@ -77794,7 +77672,6 @@ domain:sensetime.com
 domain:senseyun.com
 domain:sensivo.com
 domain:sensors-iot.net
-domain:sensorsdata.cn
 domain:sensorsdata.com
 domain:sensorsdatavip.com
 domain:senssun.com
@@ -77888,7 +77765,6 @@ domain:sexytea2013.com
 domain:seyoo.net
 domain:seyuma-cn.com
 domain:sf-airlines.com
-domain:sf-api-token-service.itunes.apple.com
 domain:sf-auto.com
 domain:sf-bearing.com
 domain:sf-bsd.com
@@ -78106,9 +77982,7 @@ domain:sh-oca.com
 domain:sh-pet.com
 domain:sh-playmax.com
 domain:sh-pn.com
-domain:sh-pod1-smp-device.apple.com
 domain:sh-pod2-smp-device.apple.com
-domain:sh-pod3-smp-device.apple.com
 domain:sh-pp.com
 domain:sh-printing.com
 domain:sh-prosperity.com
@@ -78627,6 +78501,7 @@ domain:shcljoy.com
 domain:shclkj.com
 domain:shcmer.com
 domain:shcmhr.com
+domain:shcmnet.com
 domain:shcngz.com
 domain:shcsinfo.com
 domain:shcstheatre.com
@@ -78709,7 +78584,6 @@ domain:shejiyue.com
 domain:sheketiandi.com
 domain:shekou.com
 domain:shelive.net
-domain:shell.cdn.office.net
 domain:shellpub.com
 domain:shelter-china.com
 domain:shelterdome.net
@@ -79331,6 +79205,7 @@ domain:shiyus.com
 domain:shiyutianqi.com
 domain:shizhanxia.com
 domain:shizhuang-inc.com
+domain:shizhuang-inc.net
 domain:shizhuolin.com
 domain:shizhuonet.com
 domain:shjakfyy.com
@@ -79477,7 +79352,6 @@ domain:shop2cn.com
 domain:shopbackdrop.com
 domain:shopchaoren.com
 domain:shopeesell.com
-domain:shopeesz.com
 domain:shopex123.com
 domain:shopimgs.com
 domain:shopin.net
@@ -80020,7 +79894,6 @@ domain:shuqireader.com
 domain:shuqistat.com
 domain:shuquge.com
 domain:shuquge.la
-domain:shuquta.com
 domain:shuquxs.com
 domain:shuquzw.la
 domain:shuqw.com
@@ -80956,6 +80829,7 @@ domain:skjcsc.com
 domain:skktec.com
 domain:skl.net
 domain:skland.com
+domain:skland.net
 domain:skldoor.com
 domain:sklinux.com
 domain:skmgc.com
@@ -81949,7 +81823,6 @@ domain:sozhen.com
 domain:sozyb.com
 domain:sp-webfront.skypixel.com
 domain:sp.cc
-domain:sp.itunes.apple.com
 domain:sp168.com
 domain:sp588.cc
 domain:sp588.net
@@ -82024,7 +81897,6 @@ domain:speedpdf.com
 domain:speedws.com
 domain:speedws.info
 domain:speedws.org
-domain:speedysub.music.apple.com
 domain:speedzonerc.com
 domain:speiyou.com
 domain:sperogenix.com
@@ -82219,7 +82091,6 @@ domain:srzx100.com
 domain:srzxjt.com
 domain:ss-ceo.com
 domain:ss-smartech.com
-domain:ss.bjmu.edu.cn
 domain:ss03.net
 domain:ss2007.com
 domain:ss246.com
@@ -82361,7 +82232,6 @@ domain:sszsj.cc
 domain:st-fg.com
 domain:st-jzx.com
 domain:st-recovery.com
-domain:st.dl.pinyuncloud.com
 domain:st001.com
 domain:st12121.net
 domain:st123.com
@@ -82482,8 +82352,8 @@ domain:staticfile.org
 domain:statickksmg.com
 domain:staticmeow.com
 domain:statics.cc
-domain:statics.teams.cdn.office.net
 domain:staticsdd.com
+domain:staticsim.com
 domain:staticsoe.com
 domain:staticsoem.com
 domain:staticswin.com
@@ -82523,6 +82393,7 @@ domain:steambig.com
 domain:steamboxs.com
 domain:steamchina.com
 domain:steamcn.com
+domain:steamcommunity-a.akamaihd.net
 domain:steamdd.com
 domain:steamdt.com
 domain:steamgift.site
@@ -82601,7 +82472,6 @@ domain:stoneu.com
 domain:stonexp.com
 domain:stor-age.com
 domain:stor-helper.com
-domain:storage.moegirl.org.cn
 domain:storcezon.com
 domain:store.apple.com
 domain:store.apple.com.edgekey.net
@@ -82613,7 +82483,6 @@ domain:store12.com
 domain:storeapi.net
 domain:storecorefulfillment.download.prss.microsoft.com
 domain:storeedge.microsoft.com
-domain:storeedgefd.dsx.mp.microsoft.com
 domain:storkapp.me
 domain:stormorai.com
 domain:stormsend.dji.com
@@ -82636,7 +82505,6 @@ domain:stray-soul.com
 domain:streamax.com
 domain:streamaxtech.com
 domain:streamcomputing.com
-domain:streamingaudio.itunes.apple.com
 domain:streamlake.com
 domain:streamlakeapi.com
 domain:streammetal.com
@@ -82664,7 +82532,6 @@ domain:studentboss.com
 domain:studioartiz.com
 domain:studstu.com
 domain:study-cloud.com
-domain:study.163.com
 domain:study163.com
 domain:studyems.com
 domain:studyez.com
@@ -82699,7 +82566,6 @@ domain:stzy.com
 domain:stzzx.com
 domain:su-jiao.com
 domain:su-long.com
-domain:su.itunes.apple.com
 domain:suaee.com
 domain:suan5.com
 domain:suanbanyun.com
@@ -83210,7 +83076,6 @@ domain:suredeliverses.com
 domain:surely.cool
 domain:surerp.com
 domain:surface-microsoftstore.com
-domain:surface.download.prss.microsoft.com
 domain:surface.downloads.prss.microsoft.com
 domain:surfacetreatmentgroup.com
 domain:surfcg.com
@@ -83769,7 +83634,6 @@ domain:synapse-x-assets.razerzone.com
 domain:synapse3ui-common-staging.razerzone.com
 domain:synapse3ui-common.razerzone.com
 domain:synball.com
-domain:sync.itunes.apple.com
 domain:syncedoffplanet.com
 domain:syncozymes.com
 domain:syngars.com
@@ -84806,6 +84670,7 @@ domain:ta39.com
 domain:taaas.org
 domain:taagoo.com
 domain:tabalt.net
+domain:tabbit.com
 domain:tabbitbrowser.com
 domain:tableauxmly.com
 domain:tabuzhe.com
@@ -85255,6 +85120,7 @@ domain:tapdata.net
 domain:tapdb.com
 domain:tapdb.net
 domain:tapimg.com
+domain:tapimg.net
 domain:tapjoytech.com
 domain:tapnow.art
 domain:tapnow.media
@@ -85566,6 +85432,8 @@ domain:tdnsv13.com
 domain:tdnsv13.net
 domain:tdnsv14.com
 domain:tdnsv14.net
+domain:tdnsv15.com
+domain:tdnsv15.net
 domain:tdnsv2.com
 domain:tdnsv2.net
 domain:tdnsv3.com
@@ -85948,6 +85816,7 @@ domain:tencentmdb.com
 domain:tencentmeeting.com
 domain:tencentmfa.com
 domain:tencentmind.com
+domain:tencentmiying.com
 domain:tencentmovie.com
 domain:tencentmusic.com
 domain:tencentoa.com
@@ -86070,6 +85939,7 @@ domain:tenorshare.com
 domain:tenorshare.tw
 domain:tenovatech.com
 domain:tenpay.com
+domain:tenpayglobal.com
 domain:tenqent.com
 domain:tenrays.com
 domain:tensafe.com
@@ -86170,7 +86040,6 @@ domain:tezhengma.com
 domain:tezhongzhuangbei.com
 domain:tezign.com
 domain:tf-bm.com
-domain:tf-feedback.itunes.apple.com
 domain:tf.wiki
 domain:tf56.com
 domain:tfauto.net
@@ -86729,6 +86598,7 @@ domain:tiaovon.com
 domain:tiaoyue.xyz
 domain:tiaozaoj.com
 domain:tiaozhanbei.net
+domain:tiapi.net
 domain:tiatiatoutiao.com
 domain:tibaitong.com
 domain:tibet3.com
@@ -86843,7 +86713,6 @@ domain:timanetworks.com
 domain:timbrd.com
 domain:time-weekly.com
 domain:time-year.com
-domain:time.amazonaws.cn
 domain:time.izatcloud.net
 domain:time.xtracloud.net
 domain:time163.com
@@ -87005,8 +86874,6 @@ domain:tj-guangxin.com
 domain:tj-kingdee.com
 domain:tj-model.com
 domain:tj-pod1-smp-device.apple.com
-domain:tj-pod2-smp-device.apple.com
-domain:tj-pod3-smp-device.apple.com
 domain:tj-un.com
 domain:tj0573.com
 domain:tj20.com
@@ -87040,7 +86907,6 @@ domain:tjcta.org
 domain:tjculture.com
 domain:tjcyts.com
 domain:tjczjxsb.com
-domain:tjdeviser.com
 domain:tjdewy.com
 domain:tjdyf.com
 domain:tjeco-city.com
@@ -87180,7 +87046,6 @@ domain:tl100.com
 domain:tl2y.com
 domain:tl391.com
 domain:tl50.com
-domain:tl88.net
 domain:tlang.com
 domain:tlbapm.com
 domain:tlbsbigdata.com
@@ -88341,6 +88206,8 @@ domain:ttbbss.com
 domain:ttbyte.com
 domain:ttbyte.net
 domain:ttcad.com
+domain:ttdns1.com
+domain:ttdns2.com
 domain:ttdnsa.com
 domain:ttdown.com
 domain:ttdsw.com
@@ -89503,6 +89370,7 @@ domain:ukusk12.com
 domain:ukvisacenterd.com
 domain:ulab360.com
 domain:ulamps.com
+domain:ulanzistudio.com
 domain:ulanzou.com
 domain:ulapia.com
 domain:ule.com
@@ -89668,7 +89536,6 @@ domain:uniostay.com
 domain:uniow.com
 domain:unipack-tech.com
 domain:uniproud.com
-domain:unipus.cn
 domain:unisapps.com
 domain:uniscope.com
 domain:unisdigital.com
@@ -89710,7 +89577,6 @@ domain:unittec.com
 domain:unitweld.com
 domain:unitymanual.com
 domain:univ-bio.com
-domain:universal-activity-service.itunes.apple.com
 domain:university-hr.com
 domain:uniview.com
 domain:univista-isg.com
@@ -89827,7 +89693,6 @@ domain:upma.site
 domain:upnono.com
 domain:upoem1.com
 domain:upowerchain.com
-domain:upp.itunes.apple.com
 domain:uppershop.hk
 domain:upppt.com
 domain:upqzfile.com
@@ -90095,7 +89960,6 @@ domain:uwan.com
 domain:uwayparking.com
 domain:uwaysoft.com
 domain:uwenku.com
-domain:uwn.com
 domain:uwntek.com
 domain:uworter.com
 domain:ux18.com
@@ -90326,6 +90190,7 @@ domain:vclbroker.com
 domain:vclbrokers.com
 domain:vcled.com
 domain:vcloud-byte.com
+domain:vcloudapi.com
 domain:vcloudgtm.com
 domain:vcloudlive.net
 domain:vcloudstc.com
@@ -90368,6 +90233,7 @@ domain:ve-trafficroute.net
 domain:ve70.com
 domain:vearne.cc
 domain:vebaike.com
+domain:vecdnlb.com
 domain:vecentek.com
 domain:veckinc.com
 domain:veclightyear.com
@@ -90413,6 +90279,7 @@ domain:velledq.com
 domain:velocaps.com
 domain:vemarsdev.com
 domain:vemarsstatic.com
+domain:vemarsweb.com
 domain:vemic.com
 domain:vemte.com
 domain:vemvm.com
@@ -90837,6 +90704,7 @@ domain:vksir.zone
 domain:vksoft.com
 domain:vkua.com
 domain:vkxiazai.com
+domain:vlabimg.com
 domain:vlabstatic.com
 domain:vlabvod.com
 domain:vlan.fun
@@ -90984,6 +90852,7 @@ domain:volceapi.com
 domain:volceapplog.com
 domain:volcecr.com
 domain:volcecw.com
+domain:volcenginapi.com
 domain:volcengine-api-test.com
 domain:volcengine-api.com
 domain:volcengine-dns.com
@@ -90991,6 +90860,7 @@ domain:volcengine-dns.net
 domain:volcengine.com
 domain:volcengine.net
 domain:volcenginealb.com
+domain:volcengineapi-test.com
 domain:volcengineapi.com
 domain:volcenginedns.com
 domain:volcenginedns.net
@@ -91204,6 +91074,7 @@ domain:vsane.com
 domain:vsaol.com
 domain:vsbclub.com
 domain:vsbuys.com
+domain:vscenevideo.com
 domain:vscode.download.prss.microsoft.com
 domain:vscops.com
 domain:vsean.net
@@ -93023,7 +92894,6 @@ domain:wfshiliyy.com
 domain:wfswjt.com
 domain:wfsydzxyy.com
 domain:wfsyzx.net
-domain:wftihvn.xyz
 domain:wfuyu.com
 domain:wfwzg.xyz
 domain:wfy.pub
@@ -93963,6 +93833,7 @@ domain:wlmqwb.com
 domain:wlnh.net
 domain:wlnjsb.com
 domain:wlnmp.com
+domain:wlog.kuaishou.com
 domain:wlol.com
 domain:wlphp.com
 domain:wlplove.com
@@ -94033,7 +93904,6 @@ domain:wmqt.net
 domain:wmqzyyy.com
 domain:wmrjkf.com
 domain:wms100.com
-domain:wmsjsteam.com
 domain:wmsjyun.com
 domain:wmslz.com
 domain:wmsub.com
@@ -94226,6 +94096,7 @@ domain:womei.org
 domain:womeifilm.com
 domain:womeimenye.com
 domain:women-heart.com
+domain:womendedw.com
 domain:womenofchina.com
 domain:wonadea.com
 domain:wonder-link.net
@@ -94416,6 +94287,7 @@ domain:wozhuan.com
 domain:wp-china-yes.net
 domain:wp-hz.com
 domain:wpan123.com
+domain:wpassets-gamma.com
 domain:wpbattery.com
 domain:wpcsh.com
 domain:wpcy.com
@@ -95043,7 +94915,6 @@ domain:www.dell-brand.com
 domain:www.destinationurl.com
 domain:www.dji.com
 domain:www.djivideos.com
-domain:www.entrust.cn
 domain:www.epsonconnect.com
 domain:www.globalsign.com
 domain:www.gov.mo
@@ -95053,12 +94924,9 @@ domain:www.icloud.com
 domain:www.lenovo.net
 domain:www.libvideo.com
 domain:www.pxcc.com
-domain:www.recaptcha-cn.net
-domain:www.recaptcha.net
 domain:www.redhat.com
 domain:www.skypixel.com
 domain:www.st.com
-domain:www.support.apple.com
 domain:www.vive.com
 domain:www.yxssp.com
 domain:www1.djicdn.com
@@ -96186,6 +96054,7 @@ domain:xhsf.com
 domain:xhslink.com
 domain:xhslw.com
 domain:xhsmlt.com
+domain:xhsrcdn.com
 domain:xhsrmyy.com
 domain:xhsxmt.com
 domain:xhsyqx.com
@@ -96323,6 +96192,7 @@ domain:xiangqishan.com
 domain:xiangqu.com
 domain:xiangrikui.com
 domain:xiangrikuijianzhan.com
+domain:xiangrikuisite.com
 domain:xiangruichina.com
 domain:xiangruizulin.com
 domain:xiangshang360.com
@@ -96703,6 +96573,7 @@ domain:xiaomingtaiji.cc
 domain:xiaomingtaiji.com
 domain:xiaomingtaiji.net
 domain:xiaominr.com
+domain:xiaomiprint.com
 domain:xiaomiqiu.com
 domain:xiaomiquan.com
 domain:xiaomirom.com
@@ -96802,6 +96673,7 @@ domain:xiaowiba.com
 domain:xiaowm.com
 domain:xiaowuwl.com
 domain:xiaoxia.vip
+domain:xiaoxiaapi.com
 domain:xiaoxiang.club
 domain:xiaoxiangbz.com
 domain:xiaoxianggong.com
@@ -97185,7 +97057,6 @@ domain:xinfengming.com
 domain:xinfenlei.com
 domain:xinfinite.net
 domain:xinfox.net
-domain:xinfree.com
 domain:xinfuhk.com
 domain:xinfushe.com
 domain:xinfuyouxi.com
@@ -99530,7 +99401,6 @@ domain:xyzywl.com
 domain:xz-juming.com
 domain:xz-soft.com
 domain:xz.com
-domain:xz.pphimalayanrt.com
 domain:xz325.com
 domain:xz3733.com
 domain:xz6.com
@@ -100414,6 +100284,7 @@ domain:ydniu.com
 domain:ydr.me
 domain:ydsaso.com
 domain:ydscan.net
+domain:ydshengxue.com
 domain:ydsjpt.com
 domain:ydsrmyy.com
 domain:ydstatic.com
@@ -102406,6 +102277,7 @@ domain:youchuhuodong.com
 domain:youcloud.com
 domain:youdajx.com
 domain:youdao.com
+domain:youdaoads.com
 domain:youdaocaifu.com
 domain:youdaochem.com
 domain:youdas.com
@@ -102496,6 +102368,7 @@ domain:youku.com
 domain:youku.icu
 domain:youkua.net
 domain:youkud.com
+domain:youkuhonor.com
 domain:youkuimg.icu
 domain:youkupic.com
 domain:youlai.tech
@@ -102852,6 +102725,7 @@ domain:yqbank.com
 domain:yqbdt.com
 domain:yqbimg.com
 domain:yqbimg.net
+domain:yqbmall.com
 domain:yqchjd.com
 domain:yqcn.com
 domain:yqdtv.com
@@ -102959,7 +102833,6 @@ domain:ysepan.com
 domain:ysepay.com
 domain:ysext.com
 domain:ysfog.com
-domain:ysgang.com
 domain:ysgfood.com
 domain:ysghh.com
 domain:ysgtg.com
@@ -104014,7 +103887,6 @@ domain:yuzhengzixun.net
 domain:yuzhenhai.com
 domain:yuzhiguo.com
 domain:yuzhike.com
-domain:yuzhong.biz
 domain:yuzhong.net
 domain:yuzhongxxw.com
 domain:yuzhoua.com
@@ -105652,7 +105524,6 @@ domain:zhaolaobanla.com
 domain:zhaoliangji.com
 domain:zhaoliangjipc.com
 domain:zhaoliming.net
-domain:zhaomi.cn
 domain:zhaoming.biz
 domain:zhaomishijie.com
 domain:zhaomu.com
@@ -106590,7 +106461,6 @@ domain:zhouxingchi.info
 domain:zhouxuanyu.com
 domain:zhouyi.biz
 domain:zhouyi.cc
-domain:zhouyi114.com
 domain:zhouyiapi.com
 domain:zhouyiy.com
 domain:zhouyou360.com
@@ -106692,7 +106562,6 @@ domain:zhuchengdc.com
 domain:zhuchuang.club
 domain:zhudai.com
 domain:zhudianquan.com
-domain:zhufaner.com
 domain:zhufangdianping.com
 domain:zhuge.com
 domain:zhuge888.com
@@ -106993,6 +106862,7 @@ domain:zijieapi.com
 domain:zijieapi.net
 domain:zijiecdn.com
 domain:zijiecdn.net
+domain:zijiedj.com
 domain:zijieimg.com
 domain:zijieimg.net
 domain:zijietiaodong.com
@@ -108298,7 +108168,6 @@ domain:zs-lzlj.com
 domain:zs-nj.com
 domain:zs-rh.com
 domain:zs-united.com
-domain:zs6y.com
 domain:zs8q.com
 domain:zs9.com
 domain:zs91.com
@@ -108482,6 +108351,7 @@ domain:ztlycm.com
 domain:ztmao.com
 domain:ztmvip.com
 domain:ztn.com
+domain:ztna-dingtalk.com
 domain:ztnews.net
 domain:ztno.com
 domain:ztnwork.com
