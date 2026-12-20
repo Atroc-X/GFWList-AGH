@@ -14571,6 +14571,7 @@ domain:bingfan.com
 domain:bingganqy.com
 domain:binggo.com
 domain:binghelengmei.com
+domain:bingimg.xyz
 domain:bingj.com
 domain:bingjo.com
 domain:binglai.net
@@ -26656,6 +26657,7 @@ domain:deau-cable.com
 domain:debaochina.com
 domain:deben.me
 domain:debian-cdn.org
+domain:debug.group
 domain:debug.moe
 domain:debugdump.com
 domain:debugo.com
@@ -33303,6 +33305,7 @@ domain:flaredup.com
 domain:flash8.net
 domain:flash8f.com
 domain:flashcat.cloud
+domain:flashduty.com
 domain:flashgame163.com
 domain:flashgene.com
 domain:flashkrypton.com
@@ -44876,6 +44879,7 @@ domain:houqigo.com
 domain:houqinbao.com
 domain:houqun.net
 domain:houquner.com
+domain:hourenlx.com
 domain:hourui-arch.net
 domain:house086.com
 domain:house178.com
@@ -72407,6 +72411,7 @@ domain:qijianzs.com
 domain:qijiapay.com
 domain:qijiayoudao.net
 domain:qijilvxing.com
+domain:qijing.net
 domain:qijishow.com
 domain:qijishu.com
 domain:qijiyun.vip
@@ -86307,7 +86312,6 @@ domain:thyuu.com
 domain:thz56.com
 domain:thzab.com
 domain:thztv.net
-domain:thzu.cc
 domain:ti-solar.com
 domain:ti0s.com
 domain:tiamaes.com
@@ -95688,6 +95692,7 @@ domain:xcxvs.com
 domain:xcxwo.com
 domain:xcxymw.com
 domain:xcxzww.com
+domain:xcyaigc.com
 domain:xcyg.net
 domain:xcz.im
 domain:xczhmzb.com
