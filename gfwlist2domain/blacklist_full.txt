@@ -2807,6 +2807,7 @@ domain:aranzadi.es
 domain:arauc.br
 domain:arc.ac.uk
 domain:arcadewank.com
+domain:arcane.com
 domain:arcgis.com
 domain:arcgisonline.com
 domain:archaeologydataservice.ac.uk
@@ -3680,6 +3681,7 @@ domain:bandag.com
 domain:bandcamp.com
 domain:bandgirlz.com
 domain:bandisoft.com
+domain:bandletale.com
 domain:bandp.ac.uk
 domain:bandpage.com
 domain:bandpcoll.ac.uk
@@ -3918,7 +3920,9 @@ domain:beaconevents.com
 domain:beanfun.com
 domain:bearteach.com
 domain:beascoremodel.com
+domain:beastgames.com
 domain:beastiegals.com
+domain:beastphilanthropy.org
 domain:beastysexlinks.com
 domain:beastythumbs.com
 domain:beatbd.com
@@ -7923,6 +7927,7 @@ domain:comparitech.com
 domain:compass-system.com
 domain:compass-systems.com
 domain:compass.is
+domain:competetft.com
 domain:competitionpolicy.ac.uk
 domain:compileheart.com
 domain:complex.ac.uk
@@ -10731,6 +10736,7 @@ domain:emc.ac.uk
 domain:emc.com
 domain:emcs.org
 domain:eme.ac.uk
+domain:emea-competitiveops.com
 domain:emec.ac.uk
 domain:emedlab.ac.uk
 domain:emergingsolutions.com
@@ -11953,6 +11959,7 @@ domain:feacbook.com
 domain:feacbooke.com
 domain:feacebook.com
 domain:feanonlinear.com
+domain:feastables.com
 domain:featurecam.com
 domain:fecbbok.com
 domain:fecbooc.com
@@ -15195,6 +15202,7 @@ domain:hexatronik.com
 domain:hexdocs.pm
 domain:hexieshe.com
 domain:hexieshe.xyz
+domain:hextechmayhem.com
 domain:hexxeh.net
 domain:hey.boo
 domain:heydoga.com
@@ -18570,6 +18578,7 @@ domain:kktv.com.tw
 domain:kktv.me
 domain:kl.ac.uk
 domain:klik.me
+domain:kling.ai
 domain:klip.me
 domain:kmc-av.com
 domain:kmc.ac.uk
@@ -19676,6 +19685,7 @@ domain:luminateeducation.ac.uk
 domain:luminateeducationgroup.ac.uk
 domain:luminategroup.ac.uk
 domain:luminews.my
+domain:lunchly.com
 domain:lunchwithpype.com
 domain:luoli.info
 domain:luotihg-tv.buzz
@@ -21643,6 +21653,9 @@ domain:mradx.net
 domain:mray.club
 domain:mrbasic.com
 domain:mrbdsm.com
+domain:mrbeast.store
+domain:mrbeastburger.com
+domain:mrbeastjobs.com
 domain:mrbonus.com
 domain:mrc.ac.uk
 domain:mrchewsasianbeaver.com
@@ -25211,6 +25224,8 @@ domain:playpcesor.com
 domain:playporngame.com
 domain:playporngames.com
 domain:playpornogames.com
+domain:playriftbound.com
+domain:playruneterra.com
 domain:plays.com.tw
 domain:playsexgames.xxx
 domain:playsexygame.com
@@ -26621,6 +26636,7 @@ domain:rcuk.ac.uk
 domain:rcukssc.ac.uk
 domain:rcvs.ac.uk
 domain:rd.com
+domain:rdatasrv.net
 domain:rdb.ru
 domain:rdf.ac.uk
 domain:rdg.ac.uk
@@ -26947,6 +26963,7 @@ domain:revitcc.com
 domain:revitsucks.net
 domain:revleft.com
 domain:revocationcheck.com
+domain:revolut.com
 domain:revolv.com
 domain:revsci.net
 domain:revuestarlight.com
@@ -26967,6 +26984,7 @@ domain:rfhsm.ac.uk
 domain:rfi.ac.uk
 domain:rfi.fr
 domain:rfi.my
+domain:rgmerch.io
 domain:rgo.ac.uk
 domain:rgpub.io
 domain:rgu.ac.uk
@@ -27008,19 +27026,25 @@ domain:rin.ac.uk
 domain:rink.hockeyapp.net
 domain:rinvdh7.xyz
 domain:riot-games.com
+domain:riot-store.co.kr
 domain:riot.com
 domain:riot.im
 domain:riot.net
+domain:riotcdn.com
 domain:riotcdn.net
+domain:riotesports.com
+domain:riotesportsdata.com
 domain:riotforgegames.com
 domain:riotgames.co.kr
 domain:riotgames.com
 domain:riotgames.info
+domain:riotgames.io
 domain:riotgames.jp
 domain:riotgames.net
 domain:riotgames.tv
 domain:riotpin.com
 domain:riotpoints.com
+domain:riotsports.com
 domain:ripe.net
 domain:ripon-cuddesdon.ac.uk
 domain:ripple.com
@@ -29132,6 +29156,7 @@ domain:sonatype.org
 domain:sonematic.net
 domain:sonemic.com
 domain:songjianjun.com
+domain:songofnunu.com
 domain:sonicbbs.cc
 domain:sonidodelaesperanza.org
 domain:sonorousporn.com
@@ -30617,6 +30642,7 @@ domain:teachingshakespeare.ac.uk
 domain:teachmyass.com
 domain:teachparentstech.org
 domain:teamamericany.com
+domain:teamfighttactics.com
 domain:teamneedforspeed.com
 domain:teamorouter.com
 domain:teamskeet.com
@@ -30736,6 +30762,7 @@ domain:telfordcollege.ac.uk
 domain:tellapart.com
 domain:tellme.pw
 domain:tellmewhygame.com
+domain:tellstones.com
 domain:tellusgb.ac.uk
 domain:telri.ac.uk
 domain:temenos.ac.uk
@@ -30980,6 +31007,7 @@ domain:thelegendarystarfy.com
 domain:theletterspage.ac.uk
 domain:thelittleslush.com
 domain:thelondonknowledgelab.ac.uk
+domain:themageseeker.com
 domain:theman.in
 domain:themanchestercollege.ac.uk
 domain:themarvelexperiencetour.com
@@ -30989,6 +31017,7 @@ domain:themercury.com.au
 domain:themessengeradelaide.com.au
 domain:themilfmovies.com
 domain:themis.ac.uk
+domain:themostdangerousgames.com
 domain:themoviedb.org
 domain:thenationalpulse.com
 domain:thenewgirlspooping.com
@@ -31167,6 +31196,7 @@ domain:thurrockcampus.ac.uk
 domain:thywords.com
 domain:thywords.com.tw
 domain:thz7.net
+domain:thzu.cc
 domain:tiananmenduizhi.com
 domain:tiananmenmother.org
 domain:tiananmenuniv.com
@@ -32843,6 +32873,7 @@ domain:vagrantcloud.com
 domain:vagrantup.com
 domain:valeursactuelles.com
 domain:valor.com.br
+domain:valorantesports.com
 domain:valorantinfo.com
 domain:valoreconomico.com.br
 domain:valorinveste.com
@@ -34536,6 +34567,7 @@ domain:wildeberies.ru
 domain:wildeberris.ru
 domain:wildfanny.com
 domain:wildfreevideos.com
+domain:wildriftesports.com
 domain:wildxxxhardcore.com
 domain:wiliberes.ru
 domain:willberiess.ru
