@@ -70,6 +70,9 @@
 # partnersonline
 (@&!)partnersonline.com
 
+# revolut.com
+(@&!)revolut.com
+
 # AcgnX
 (@&!)share.acgnx.net
 (@&!)share.acgnx.se
