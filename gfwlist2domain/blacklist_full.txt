@@ -35064,6 +35064,7 @@ domain:xcg123.com
 domain:xchina.co
 domain:xchina.fun
 domain:xcity.jp
+domain:xclient.info
 domain:xcritic.com
 domain:xcum.com
 domain:xda-cdn.com
