@@ -4598,6 +4598,7 @@ domain:binance.us
 domain:binance.vision
 domain:binanceapi.com
 domain:binancecnt.com
+domain:binancefuture.com
 domain:binanceru.net
 domain:binancezh.be
 domain:binancezh.biz
@@ -9002,6 +9003,7 @@ domain:delltechcenter.com
 domain:delltechnologies.com
 domain:delltechnologiescapital.com
 domain:delltechnologiesworld.com
+domain:delta-dubbing.online
 domain:deltacredit.ru
 domain:deluxe.com.hk
 domain:delvenetworks.com
@@ -26788,6 +26790,7 @@ domain:redditmedia.com
 domain:redditspace.com
 domain:redditstatic.com
 domain:redditstatus.com
+domain:reddituploads.com
 domain:redfaptube.com
 domain:redgifs.com
 domain:redhat.com
@@ -33042,6 +33045,7 @@ domain:veoh.com
 domain:veporn.com
 domain:vepornhd.club
 domain:veporno.net
+domain:vercel-analytics.com
 domain:vercel-dns.com
 domain:vercel-insights.com
 domain:vercel-status.com
@@ -33050,6 +33054,7 @@ domain:vercel.app
 domain:vercel.blog
 domain:vercel.dev
 domain:vercel.events
+domain:vercel.link
 domain:vercel.live
 domain:vercel.pub
 domain:vercel.sh
