@@ -14003,6 +14003,7 @@ domain:kagi.com
 domain:kagyu.org
 domain:kagyumonlam.org
 domain:kagyuoffice.org
+domain:kaigpt.ai
 domain:kaipoke.jp
 domain:kairakudoujin.net
 domain:kaiyuan.de
@@ -25753,6 +25754,7 @@ domain:welcomix.com
 domain:weldberies.ru
 domain:weldberres.ru
 domain:weldberric.ru
+domain:welib.gl
 domain:wellberes.ru
 domain:wellberies.ru
 domain:wellfuckedwife.com

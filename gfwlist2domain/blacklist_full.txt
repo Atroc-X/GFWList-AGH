@@ -18244,6 +18244,7 @@ domain:kagyumonlam.org
 domain:kagyunews.com.hk
 domain:kagyuoffice.org
 domain:kagyuoffice.org.tw
+domain:kaigpt.ai
 domain:kaipoke.jp
 domain:kairakudoujin.net
 domain:kaiyuan.de
@@ -34276,6 +34277,7 @@ domain:weldberies.ru
 domain:weldberres.ru
 domain:weldberric.ru
 domain:welfareconditionality.ac.uk
+domain:welib.gl
 domain:well.ac.uk
 domain:wellbeing.ac.uk
 domain:wellberes.ru
