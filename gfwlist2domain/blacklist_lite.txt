@@ -1785,6 +1785,7 @@ domain:annas-archive.pk
 domain:annas-archive.se
 domain:annatam.com
 domain:annstores.net
+domain:anntw.com
 domain:annualpelvicexam.com
 domain:anobii.com
 domain:anon-v.com
@@ -4621,6 +4622,7 @@ domain:bunbunhk.com
 domain:bunny.net
 domain:bunnycdn.com
 domain:bunnylust.com
+domain:bunshun.jp
 domain:burningcamel.com
 domain:burstly.net
 domain:burstlyrewards.com
@@ -5339,6 +5341,7 @@ domain:cherrysave.com
 domain:chess.com
 domain:chesscomfiles.com
 domain:chhongbi.org
+domain:chiangraitimes.com
 domain:chianxv.buzz
 domain:chicagolandbmw.com
 domain:chicagoncmtv.com
@@ -6881,6 +6884,7 @@ domain:diabrowser.engineering
 domain:dialga.com
 domain:dialogflow.com
 domain:diamantewebcam.com
+domain:diamond.jp
 domain:diamondgirlstudio.com
 domain:dianapost.com
 domain:dianepoppos.com
@@ -11061,6 +11065,7 @@ domain:guishan.org
 domain:gumroad.com
 domain:gumtree.sg
 domain:gun-world.net
+domain:gunosy.com
 domain:gunsamerica.com
 domain:gunsandammo.com
 domain:guo.media
@@ -12299,6 +12304,7 @@ domain:i-book.com
 domain:i-book.net
 domain:i-cable.com
 domain:i-cablecomm.com
+domain:i-meihua.com
 domain:i-o-u.info
 domain:i-scmp.com
 domain:i.org
@@ -13336,6 +13342,7 @@ domain:islamicpluralism.org
 domain:islamtoday.net
 domain:ismaelan.com
 domain:ismalltits.com
+domain:ismedia.jp
 domain:ismprofessional.net
 domain:isnbank.ru
 domain:isohunt.com
@@ -13461,6 +13468,7 @@ domain:izihost.org
 domain:izles.net
 domain:izlesem.org
 domain:izmirautodeskegitimleri.com
+domain:j-cast.com
 domain:j.mp
 domain:j2objc.org
 domain:jabcomix.com
@@ -14038,6 +14046,7 @@ domain:kamisama-day.jp
 domain:kamisama-maeda-lab.com
 domain:kamkombank.ru
 domain:kampalaexclusiveescorts.com
+domain:kanaloco.jp
 domain:kanav.info
 domain:kangye.org
 domain:kankan.today
@@ -14747,6 +14756,7 @@ domain:livecamclips.com
 domain:livecoin.net
 domain:livedoor.biz
 domain:livedoor.blog
+domain:livedoor.com
 domain:livedoor.jp
 domain:livefilestore.com
 domain:livehdcams.com
@@ -17198,6 +17208,7 @@ domain:newsmax.in
 domain:newsmaxtv.com
 domain:newsnowfox.com
 domain:newspeak.cc
+domain:newspicks.com
 domain:newssyndication.com
 domain:newstamago.com
 domain:newstapa.org
@@ -17316,6 +17327,7 @@ domain:niconico.com
 domain:nicoseiga.jp
 domain:nicovideo.jp
 domain:nict.jp
+domain:nifty.com
 domain:nighost.org
 domain:nightclub.eu
 domain:nightlife141.com
@@ -19648,6 +19660,7 @@ domain:presentation.new
 domain:presentationzen.com
 domain:presentdangerchina.org
 domain:president.ir
+domain:president.jp
 domain:presidentlee.tw
 domain:press.vin
 domain:pressreader.com
@@ -21843,6 +21856,7 @@ domain:slinginternational.com
 domain:slinkset.com
 domain:slobodnaevropa.mk
 domain:slotbitches.com
+domain:slownews.com
 domain:slutclit.com
 domain:slutdump.com
 domain:slutload.com
@@ -21873,6 +21887,7 @@ domain:smartfea.com
 domain:smarthide.com
 domain:smartmailcloud.com
 domain:smartnastran.com
+domain:smartnews.com
 domain:smartone.com
 domain:smartoneholdings.com
 domain:smartonerobotics.com
@@ -22939,6 +22954,7 @@ domain:tardigrade.io
 domain:target.com
 domain:targetimg1.com
 domain:tarkov.com
+domain:taronews.tw
 domain:tasexy.com
 domain:tasexy.top
 domain:tasteofpremium.jp
@@ -23170,8 +23186,11 @@ domain:thai69.com
 domain:thaicherry.com
 domain:thaichix.com
 domain:thaicuties.com
+domain:thaiexaminer.com
 domain:thaigirls.net
 domain:thaigirls100.net
+domain:thaipbsworld.com
+domain:thaipublica.org
 domain:thanksloyalty.com
 domain:thawte.com
 domain:thawte.de
