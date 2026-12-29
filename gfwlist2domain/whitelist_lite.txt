@@ -3352,6 +3352,7 @@ domain:36-7.com
 domain:360-g.net
 domain:360-game.net
 domain:360-jr.com
+domain:360.cn
 domain:360.com
 domain:360.net
 domain:3600.com
@@ -4044,6 +4045,7 @@ domain:4007112366.com
 domain:4007123123.com
 domain:4007777958.com
 domain:4008-197-197.com
+domain:4008-517-517.cn
 domain:4008000000.com
 domain:4008005216.com
 domain:4008075595.com
@@ -8616,6 +8618,7 @@ domain:abusky.com
 domain:abuyun.com
 domain:aby.pub
 domain:abyssdawn.com
+domain:ac.cn
 domain:ac.fun
 domain:ac268.com
 domain:ac57.com
@@ -8673,7 +8676,6 @@ domain:acewill.net
 domain:acfechina.org
 domain:acflow.com
 domain:acftu.org
-domain:acfun.cn
 domain:acfun.com
 domain:acfun.net
 domain:acfun.tv
@@ -10176,6 +10178,7 @@ domain:alikunlun.com
 domain:alikunlun.net
 domain:aliloan.com
 domain:aliluya.com
+domain:alimama.cn
 domain:alimama.com
 domain:alimebot.com
 domain:alimei.com
@@ -10526,6 +10529,9 @@ domain:amaxchina.com
 domain:amayad.com
 domain:amazfit.com
 domain:amazingsys.com
+domain:amazonaws.cn
+domain:amazonwebservices.cn
+domain:amazonworkdocs.cn
 domain:ambassadorchina.com
 domain:amberbj.com
 domain:amberedu.com
@@ -10604,6 +10610,7 @@ domain:amzdh.com
 domain:amzkeys.com
 domain:amzmm.com
 domain:amzndns-cn.biz
+domain:amzndns-cn.cn
 domain:amzndns-cn.com
 domain:amzndns-cn.net
 domain:an1health.com
@@ -12038,7 +12045,10 @@ domain:awmote.com
 domain:aword.net
 domain:awotuan.com
 domain:awoyun.com
+domain:aws-border.cn
+domain:aws-icp-domain-manager.cn
 domain:awsamazonlab.com
+domain:awsapps.cn
 domain:awsdns-cn-00.com
 domain:awsdns-cn-00.net
 domain:awsdns-cn-01.biz
@@ -12171,6 +12181,7 @@ domain:awsdns-vip.com
 domain:awsonamazon.com
 domain:awspaas.com
 domain:awspony.com
+domain:awsstatic.cn
 domain:awstar.net
 domain:awtmt.com
 domain:awx1.com
@@ -18546,6 +18557,8 @@ domain:cfsuper.com
 domain:cftcredit.com
 domain:cftea.com
 domain:cftecgroup.com
+domain:cftest5.cn
+domain:cftest6.cn
 domain:cftest7.com
 domain:cftest8.com
 domain:cftsupport.com
@@ -21524,6 +21537,7 @@ domain:cloudencent.com
 domain:cloudflare-cn.com
 domain:cloudflare.fun
 domain:cloudflareanycast.net
+domain:cloudflarechina.cn
 domain:cloudflarecn.net
 domain:cloudflareglobal.net
 domain:cloudflareinsights-cn.com
@@ -21535,6 +21549,8 @@ domain:cloudflarestoragegw.com
 domain:cloudflvare.com
 domain:cloudfoshan.com
 domain:cloudfront-cn.net
+domain:cloudfront-test.cn
+domain:cloudfront.cn
 domain:cloudfuqing.com
 domain:cloudganzhou.com
 domain:cloudgap.net
@@ -22784,7 +22800,6 @@ domain:co-mens.com
 domain:co-plant.com
 domain:co-sail.com
 domain:co-trust.com
-domain:co.nl
 domain:co188.com
 domain:co1in.me
 domain:co2coin.org
@@ -26069,6 +26084,7 @@ domain:dbank.com
 domain:dbankcdn.com
 domain:dbankcdn.ru
 domain:dbankcloud.asia
+domain:dbankcloud.cn
 domain:dbankcloud.com
 domain:dbankcloud.eu
 domain:dbankcloud.ru
@@ -28277,6 +28293,7 @@ domain:douyongtuan.com
 domain:douyou100.com
 domain:douyu.com
 domain:douyu.tv
+domain:douyucdn.cn
 domain:douyuedui.com
 domain:douyuex.com
 domain:douyuscdn.com
@@ -29881,6 +29898,7 @@ domain:edty.com
 domain:edu-cj.com
 domain:edu-edu.com
 domain:edu-nw.com
+domain:edu.cn
 domain:edu.kg
 domain:edu03.com
 domain:edu1488.com
@@ -33079,6 +33097,7 @@ domain:foctek.com
 domain:focus-efc.com
 domain:focus-eloan.com
 domain:focus-fusion.com
+domain:focus.cn
 domain:focuschina.com
 domain:focusight.net
 domain:focussend.com
@@ -37209,6 +37228,7 @@ domain:gtibee.com
 domain:gtig-esen.com
 domain:gtig.com
 domain:gtiggm.com
+domain:gtimg.cn
 domain:gtimg.com
 domain:gtinno.com
 domain:gtja-allianz.com
@@ -55277,6 +55297,7 @@ domain:kg.com
 domain:kghbcn.com
 domain:kgimg.com
 domain:kgipr.com
+domain:kglink.cn
 domain:kgnmkj.com
 domain:kgogame.com
 domain:kgzyy.com
@@ -56213,6 +56234,7 @@ domain:kuaishangkf.com
 domain:kuaishebao.com
 domain:kuaishiedu.com
 domain:kuaishou-gz.com
+domain:kuaishou.cn
 domain:kuaishou.com
 domain:kuaishouapp.com
 domain:kuaishouapp.net
@@ -61706,6 +61728,7 @@ domain:mccchina.com
 domain:mcchcdn.com
 domain:mccshhospital.com
 domain:mcd.cc
+domain:mcd.cn
 domain:mcdchina.net
 domain:mcdemo.show
 domain:mcdsusan.com
@@ -67355,6 +67378,9 @@ domain:nvzhanshen.com
 domain:nw-host.com
 domain:nw0898.com
 domain:nwbiotec.com
+domain:nwcdcloud.cn
+domain:nwcddns.cn
+domain:nwcdinfosec.cn
 domain:nwct.me
 domain:nwdlink.com
 domain:nweon.com
@@ -68779,6 +68805,7 @@ domain:panghuasheng.com
 domain:pangjun.com
 domain:pangku.com
 domain:pangku01.com
+domain:pangle.cn
 domain:pangmao56.com
 domain:pangmaovc.com
 domain:pangod.com
@@ -72203,6 +72230,7 @@ domain:qm41.com
 domain:qm69.com
 domain:qm989.com
 domain:qmacro.com
+domain:qmai.cn
 domain:qmai.com
 domain:qmail.com
 domain:qmceo.com
@@ -72557,6 +72585,7 @@ domain:qtedu.net
 domain:qteng.net
 domain:qter.org
 domain:qtest8.com
+domain:qtfm.cn
 domain:qtgz.cc
 domain:qth8.com
 domain:qthinker.net
@@ -72680,6 +72709,7 @@ domain:quanzhougastronomy.com
 domain:quanzhua.com
 domain:quanziapp.com
 domain:quaolai.com
+domain:quark.cn
 domain:quarkbook.com
 domain:quarkers.com
 domain:quartzhy.com
@@ -74548,6 +74578,7 @@ domain:roundyule.com
 domain:rouruan.com
 domain:roushidongwu.com
 domain:rousin.com
+domain:route53.cn
 domain:route78asia.com
 domain:router.tw
 domain:routerclub.com
@@ -78440,6 +78471,7 @@ domain:shopimgs.com
 domain:shopin.net
 domain:shoplazza.com
 domain:shopnc.net
+domain:shoppingads.cn
 domain:shoppkk.com
 domain:shoprobam.com
 domain:shopscrm.com
@@ -79377,6 +79409,7 @@ domain:simuwang.com
 domain:simwe.com
 domain:sin0sites.com
 domain:sina-cf.com
+domain:sina.cn
 domain:sina.com
 domain:sina.lt
 domain:sina.net
@@ -79385,7 +79418,9 @@ domain:sinacloud.net
 domain:sinadaxue.com
 domain:sinaedge.com
 domain:sinaft.com
+domain:sinaimg.cn
 domain:sinaimg.com
+domain:sinajs.cn
 domain:sinajs.com
 domain:sinalog.com
 domain:sinaluming.com
@@ -85932,6 +85967,7 @@ domain:tjpma.org
 domain:tjpme.com
 domain:tjportnet.com
 domain:tjq.com
+domain:tjqonline.cn
 domain:tjqq.cc
 domain:tjrenliziyuan.com
 domain:tjrenmu.com
@@ -88532,6 +88568,8 @@ domain:unitree.com
 domain:unitree.work
 domain:unittec.com
 domain:unitweld.com
+domain:unity.cn
+domain:unitychina.cn
 domain:unitymanual.com
 domain:univ-bio.com
 domain:university-hr.com
@@ -91116,6 +91154,7 @@ domain:weibanan.com
 domain:weibang.vip
 domain:weibangong.com
 domain:weibanzhushou.com
+domain:weibo.cn
 domain:weibo.com
 domain:weibo.tv
 domain:weibocdn.com

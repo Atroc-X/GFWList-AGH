@@ -978,6 +978,7 @@ domain:adporn.cc
 domain:adpornu.xyz
 domain:ads-pixiv.net
 domain:ads-twitter.com
+domain:ads.yandex
 domain:adsadvisor.io
 domain:adsense.com
 domain:adsensecustomsearchads.com
@@ -992,6 +993,7 @@ domain:adskengpr.net
 domain:adtcc.com
 domain:adtidy.net
 domain:adtidy.org
+domain:adtrafficquality.google
 domain:adult-h.com
 domain:adult-home-videos.com
 domain:adult-list.com
@@ -4541,7 +4543,6 @@ domain:bronto.com
 domain:brookings.edu
 domain:brotli.org
 domain:brourou.com
-domain:browser-intake-datadoghq.com
 domain:browser.run
 domain:brucewang.net
 domain:brutalbdsmtube.com
@@ -6525,7 +6526,6 @@ domain:data18.com
 domain:databank.ru
 domain:datacenters.google
 domain:datacloudmy.com
-domain:datadoghq.com
 domain:dataframeworks.com
 domain:datalabour.com
 domain:dataliberation.org
@@ -19957,6 +19957,7 @@ domain:qbittorrent.org
 domain:qbmengmei6.mom
 domain:qckprn.com
 domain:qcmod.xyz
+domain:qcomgeo2.com
 domain:qcpp1.net
 domain:qctconnect.com
 domain:qdiehzz7.me
@@ -22486,6 +22487,7 @@ domain:steemitwallet.com
 domain:steezylist.com
 domain:steganos.com
 domain:steganos.net
+domain:stel.com
 domain:stellasora.global
 domain:stellasora.jp
 domain:stepchina.com
@@ -24631,6 +24633,7 @@ domain:v2.help
 domain:v2board.com
 domain:v2ex.co
 domain:v2ex.com
+domain:v2ex.pro
 domain:v2fly.org
 domain:v2mm.tech
 domain:v2ph.com
@@ -26655,6 +26658,7 @@ domain:xtom.nl
 domain:xtom.sg
 domain:xtom.social
 domain:xtom.us
+domain:xtracloud.net
 domain:xtube.com
 domain:xtubebdsm.com
 domain:xtubezoo.com
@@ -26972,7 +26976,6 @@ domain:yamoon.club
 domain:yande.re
 domain:yandex-bank.net
 domain:yandex-metrica.ru
-domain:yandex-net.ru
 domain:yandex-team.com
 domain:yandex-team.ru
 domain:yandex.aero
@@ -27256,6 +27259,7 @@ domain:youtube.cr
 domain:youtube.cz
 domain:youtube.de
 domain:youtube.dk
+domain:youtube.ec
 domain:youtube.ee
 domain:youtube.es
 domain:youtube.fi
@@ -27264,8 +27268,10 @@ domain:youtube.ge
 domain:youtube.gr
 domain:youtube.gt
 domain:youtube.hk
+domain:youtube.hn
 domain:youtube.hr
 domain:youtube.hu
+domain:youtube.id
 domain:youtube.ie
 domain:youtube.in
 domain:youtube.iq
@@ -27276,6 +27282,7 @@ domain:youtube.jp
 domain:youtube.kr
 domain:youtube.kz
 domain:youtube.la
+domain:youtube.li
 domain:youtube.lk
 domain:youtube.lt
 domain:youtube.lu
@@ -27317,6 +27324,7 @@ domain:youtube.ua
 domain:youtube.ug
 domain:youtube.uy
 domain:youtube.vn
+domain:youtubebrandcast.com
 domain:youtubecisco.com
 domain:youtubecn.com
 domain:youtubefanfest.com
@@ -27326,6 +27334,8 @@ domain:youtubego.id
 domain:youtubego.in
 domain:youtubekids.com
 domain:youtubemobilesupport.com
+domain:youtubemusic.com
+domain:youtubetv.com
 domain:youversion.com
 domain:youversionapi.com
 domain:youwin.com
