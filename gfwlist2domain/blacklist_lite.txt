@@ -12938,6 +12938,7 @@ domain:institut-tibetain.org
 domain:instituteofwar.org
 domain:instructables.com
 domain:insuyo.xyz
+domain:int-azure-api.net
 domain:intagram.com
 domain:intagrm.com
 domain:intc.com
@@ -16931,6 +16932,7 @@ domain:namu.wiki
 domain:nan-net.com
 domain:nandazhan.com
 domain:nanhuyt.com
+domain:nano.org
 domain:nanonamad.com
 domain:nanopool.org
 domain:nanyang.com
@@ -20405,6 +20407,7 @@ domain:regiongold.com
 domain:registerhulu.com
 domain:registeridm.com
 domain:registry.google
+domain:regprivate.ru
 domain:reimu.net
 domain:reiporno.com
 domain:relateiq.com
@@ -23644,6 +23647,7 @@ domain:tmblr.co
 domain:tmdb.org
 domain:tmdfish.com
 domain:tmei-taoyuan.com
+domain:tmgm.com
 domain:tmi.me
 domain:tmiaf.ru
 domain:tmimgcdn.com
@@ -24565,6 +24569,7 @@ domain:usus.cc
 domain:usvimosquito.com
 domain:usvimosquitoproject.com
 domain:utdstc.com
+domain:utopia.cool
 domain:utopianpal.com
 domain:uu-gg.com
 domain:uug22.com
@@ -25205,6 +25210,7 @@ domain:vmwsalesrewards.com
 domain:vmwservices.com
 domain:vmwxw.com
 domain:vnanchoi.ca
+domain:vneshtbank.ru
 domain:vnet.link
 domain:vnware.net
 domain:vo.live
@@ -25504,6 +25510,7 @@ domain:vtb.com
 domain:vtb.ru
 domain:vtbbo.ru
 domain:vtbglobalperspectives.com
+domain:vtmarkets.com
 domain:vtrahe.page
 domain:vtsociety.org
 domain:vtunnel.com
@@ -25999,6 +26006,7 @@ domain:willyporn.com
 domain:wilsoncenter.org
 domain:wimpmusic.com
 domain:windows-int.net
+domain:windows-ppe.net
 domain:windows.nl
 domain:windows8.hk
 domain:windowsazure.com
