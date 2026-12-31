@@ -980,6 +980,7 @@ domain:ads-pixiv.net
 domain:ads-twitter.com
 domain:ads.yandex
 domain:adsadvisor.io
+domain:adsbygoogle.com
 domain:adsense.com
 domain:adsensecustomsearchads.com
 domain:adsenseformobileapps.com
@@ -3947,6 +3948,7 @@ domain:blurams.app
 domain:blurams.com
 domain:blylq.buzz
 domain:blz-contentstack.com
+domain:blzstatic.com
 domain:bm-bank.ru
 domain:bmdru.com
 domain:bmfinn.com
@@ -17742,6 +17744,7 @@ domain:nudekenya.com
 domain:nudelive.com
 domain:nudematurewomenpics.com
 domain:nudemilfporn.com
+domain:nudeov.com
 domain:nudes7.com
 domain:nudespree.com
 domain:nudeteen.org
@@ -19782,6 +19785,7 @@ domain:prostoporno.net
 domain:prostores.com
 domain:prostudiobeatscybersale.com
 domain:prothots.com
+domain:protobuf.dev
 domain:proton.me
 domain:protondb.com
 domain:protonmail.ch
@@ -21069,6 +21073,7 @@ domain:screenwisetrends.com
 domain:screenwisetrendspanel.com
 domain:screw-my-wife.com
 domain:scribd.com
+domain:scriptcat.org
 domain:scripts-for-ucoz.ru
 domain:scriptspot.com
 domain:scrolller.com

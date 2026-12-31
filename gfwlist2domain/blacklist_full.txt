@@ -1162,6 +1162,7 @@ domain:ads.yandex
 domain:ads.yandex.ru
 domain:ads.youtube.com
 domain:adsadvisor.io
+domain:adsbygoogle.com
 domain:adsense.com
 domain:adsensecustomsearchads.com
 domain:adsenseformobileapps.com
@@ -4950,6 +4951,7 @@ domain:blurams.com
 domain:blws.ac.uk
 domain:blylq.buzz
 domain:blz-contentstack.com
+domain:blzstatic.com
 domain:bm-bank.ru
 domain:bm14.ac.uk
 domain:bmac.ac.uk
@@ -23492,6 +23494,7 @@ domain:nudekenya.com
 domain:nudelive.com
 domain:nudematurewomenpics.com
 domain:nudemilfporn.com
+domain:nudeov.com
 domain:nudes7.com
 domain:nudespree.com
 domain:nudeteen.org
@@ -26001,6 +26004,7 @@ domain:prostores.com
 domain:prostudiobeatscybersale.com
 domain:proteus.ac.uk
 domain:prothots.com
+domain:protobuf.dev
 domain:proton.me
 domain:protondb.com
 domain:protonmail.ch
@@ -27895,6 +27899,7 @@ domain:screenwisetrendspanel.com
 domain:screw-my-wife.com
 domain:scri.ac.uk
 domain:scribd.com
+domain:scriptcat.org
 domain:scripts-for-ucoz.ru
 domain:scriptspot.com
 domain:scrolla.ac.uk
