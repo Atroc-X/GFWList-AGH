@@ -15671,7 +15671,6 @@ domain:michill.jp
 domain:mickey.tv
 domain:mickybells.com
 domain:micoach.com
-domain:microad.jp
 domain:microbit.org
 domain:microsoft-falcon.io
 domain:microsoft-give.com
@@ -23971,6 +23970,7 @@ domain:tsunagarumon.com
 domain:tsundora.com
 domain:tsyum.com
 domain:tt-rss.org
+domain:tt.ru
 domain:tt1069.com
 domain:ttcdn-us.com
 domain:tteshop.com

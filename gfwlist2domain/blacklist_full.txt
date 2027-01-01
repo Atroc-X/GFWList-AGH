@@ -20648,7 +20648,6 @@ domain:mickey.tv
 domain:mickybells.com
 domain:micoach.com
 domain:microad.co.jp
-domain:microad.jp
 domain:microbit.org
 domain:microbusiness.ac.uk
 domain:microgravity.ac.uk
@@ -31834,6 +31833,7 @@ domain:tsundora.com
 domain:tsuradou.noonvob.com
 domain:tsyum.com
 domain:tt-rss.org
+domain:tt.ru
 domain:tt1069.com
 domain:ttc.ac.uk
 domain:ttcdn-us.com
